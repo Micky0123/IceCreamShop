@@ -1,0 +1,87 @@
+﻿<Page x:Class="IceCreamShop.AddTypeIngredient"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:IceCreamShop"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"  Background="{x:Null}"
+      Title="AddTypeIngredient">
+  
+    <!--<Page.Resources>
+        -->
+    <!--<local:ValidationIsHebrow x:Key="vih"/>-->
+    <!--
+        <Style x:Key="textBoxInError" TargetType="TextBox">
+            <Style.Triggers>
+                <Trigger Property="Validation.HasError" Value="true">
+                    <Setter Property="ToolTip"
+                             Value="{Binding RelativeSource={x:Static RelativeSource.Self},
+                             Path=(Validation.Errors)[0].ErrorContent}"/>
+                    <Setter Property="BorderBrush" Value="Red"/>
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+        <Style x:Key="txtError" TargetType="TextBox">
+            <Style.Triggers>
+                <Trigger Property="Validation.HasError" Value="true">
+                    <Setter Property="Validation.ErrorTemplate">
+                        <Setter.Value>
+                            <ControlTemplate>
+                                <StackPanel>
+                                    <AdornedElementPlaceholder/>
+                                    <TextBlock HorizontalAlignment="Right" Text="{Binding [0].ErrorContent}" Foreground="Red"/>
+                                </StackPanel>
+                            </ControlTemplate>
+                        </Setter.Value>
+                    </Setter>
+                    <Setter Property="BorderBrush" Value="Red"/>
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+    </Page.Resources>-->
+    <Grid ShowGridLines="False">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="60"/>
+            <RowDefinition Height="30"/>
+            <RowDefinition Height="45"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition/>
+            <RowDefinition Height="45"/>
+            <RowDefinition Height="30"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="180"/>
+            <ColumnDefinition Width="2*"/>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="Auto"/>
+            <ColumnDefinition Width="200"/>
+        </Grid.ColumnDefinitions>
+        <Label Content=":שם סוג רכיב" Grid.Row="2" Grid.Column="3" HorizontalAlignment="Right" FontSize="20" FontFamily="Segoe UI Light" />
+        <TextBox x:Name="name" Grid.Column="2" Grid.Row="2"  TextAlignment="Right"  FontSize="18">
+            <Binding Path="TypeIngName">
+                <Binding.ValidationRules>
+                    <local:ValidationHebrow/>
+                </Binding.ValidationRules>
+            </Binding>
+        </TextBox>
+        <TextBlock Foreground="Red" Name="message" Grid.Row="2" Grid.Column="2" VerticalAlignment="Bottom" />
+        <Label Content="הזן פרטי סוג רכיב" Grid.Row="0" Grid.Column="2" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="26"/>
+        <Label Grid.Row="3" Grid.Column="3" Content="פעיל" HorizontalAlignment="Right" FontSize="20" FontFamily="Segoe UI Light"/>
+        <StackPanel  Grid.Row="3" Grid.Column="2" HorizontalAlignment="Right" >
+            <RadioButton Content="כן" IsChecked="{Binding Active}" FontSize="20" x:Name="yes" />
+            <RadioButton Content="לא" HorizontalAlignment="Right" FontSize="20" x:Name="no"/>
+        </StackPanel>
+        <!--<TextBox Style="{StaticResource textBoxInError}" Grid.Row="1" Grid.Column="1" Text="{Binding  TypeIngredientName}"/>-->
+        <!--<TextBox Style="{StaticResource txtError}" Grid.Column="1" Margin="51,9.6,36,9.8" Grid.Row="1">
+            <Binding Path="TypeIngredientName">
+                -->
+        <!--<Binding.ValidationRules>
+                    <local:ValidationIsHebrow/>
+                </Binding.ValidationRules>-->
+        <!--
+            </Binding>
+        </TextBox>-->
+        <Button  x:Name="save" Grid.Row="4" Grid.Column="2" VerticalAlignment="Top" Click="save_Click" Height="45"  BorderBrush="Black" Foreground="Black" Background="#FFECD2D5"/>
+    </Grid>
+</Page>

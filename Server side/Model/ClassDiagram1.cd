@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="Model.BaseEntity">
+    <Position X="10.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAEAAAAAAAA=</HashCode>
+      <FileName>BaseEntity.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Model.Customers">
+    <Position X="5" Y="3.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAABECAAAAAAAAAAAAAAAAAAAAAACBAAAAEAIAAAAAg=</HashCode>
+      <FileName>Customers.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Model.DetailIngredient">
+    <Position X="11.75" Y="3.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAABAAAAAAAAAAAACAAAAAMAAAAAAAA=</HashCode>
+      <FileName>DetailIngredient.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Model.DetailMeal">
+    <Position X="18.5" Y="3.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAIAAAAAACAAAAACAAABAMAAAAAAAA=</HashCode>
+      <FileName>DetailMeal.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Model.DetailProduct">
+    <Position X="0.5" Y="3.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAIAAAAAACAAAAACAAAAAEAAAAAIAA=</HashCode>
+      <FileName>DetailProduct.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Model.DetailTypeIng">
+    <Position X="7.25" Y="3.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAIAAAAAAACAAABAFAAAAAAAA=</HashCode>
+      <FileName>DetailTypeIng.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Model.Ingredient">
+    <Position X="14" Y="3.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AABAAAAAAQAAAAABAAAAAABABAAACAAAAAFAAAAAAAA=</HashCode>
+      <FileName>Ingredient.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Model.Meal">
+    <Position X="20.75" Y="3.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAYAAAAAAIQAAAABAAAAACAAABAEAAAAAAAA=</HashCode>
+      <FileName>Meal.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Model.MyOrders">
+    <Position X="2.75" Y="3.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAACAAAAAAgAAIAAAAAAAAAAAACABAAAEAAAAAAAA=</HashCode>
+      <FileName>MyOrders.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Model.Product">
+    <Position X="9.5" Y="3.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAQAAAAAAAAAAAABAEAAACAAAAAEAAAAIIAA=</HashCode>
+      <FileName>Product.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Model.TypeIngredient">
+    <Position X="16.25" Y="3.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAQAAAAAAAAAAAAAAAAAAAAAAAACAAAAAFAAAAAAAA=</HashCode>
+      <FileName>TypeIngredient.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

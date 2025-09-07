@@ -1,0 +1,22 @@
+﻿<UserControl x:Class="IceCreamShop.UCProduct"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:IceCreamShop"
+             mc:Ignorable="d" 
+             d:DesignHeight="450" d:DesignWidth="800">
+
+    <Grid>
+        <WrapPanel HorizontalAlignment="Right">
+            <StackPanel>
+                <WrapPanel  Name="b">
+                    <Button x:Name="pr"  Click="שם_Click" FontSize="20" Height="30" BorderBrush="#FFF8FFBD" FontWeight="Bold" Background="LightYellow" />
+                </WrapPanel>
+                <TextBlock x:Name="stock" Text="אזל מהמלאי" Visibility="Collapsed" HorizontalAlignment="Center"/>
+            </StackPanel>
+            <TextBlock Text=" " Width="20"/>
+        </WrapPanel>
+    </Grid>
+
+</UserControl>

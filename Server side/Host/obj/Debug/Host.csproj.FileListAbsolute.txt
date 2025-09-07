@@ -1,0 +1,436 @@
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\הנכון\Server\Host\bin\Debug\Host.exe.config
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\הנכון\Server\Host\bin\Debug\Host.exe
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\הנכון\Server\Host\bin\Debug\Host.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\הנכון\Server\Host\bin\Debug\Server.dll
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\הנכון\Server\Host\bin\Debug\Server.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\הנכון\Server\Host\obj\Debug\Host.csproj.CoreCompileInputs.cache
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\הנכון\Server\Host\obj\Debug\Host.csproj.CopyComplete
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\הנכון\Server\Host\obj\Debug\Host.exe
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\הנכון\Server\Host\obj\Debug\Host.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\הנכון\Server\Host\obj\Debug\Host.csproj.AssemblyReference.cache
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\גלידה\Server\Host\bin\Debug\Host.exe.config
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\גלידה\Server\Host\bin\Debug\Host.exe
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\גלידה\Server\Host\bin\Debug\Host.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\גלידה\Server\Host\bin\Debug\Server.dll
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\גלידה\Server\Host\bin\Debug\Model.dll
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\גלידה\Server\Host\bin\Debug\Server.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\גלידה\Server\Host\bin\Debug\Model.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\גלידה\Server\Host\obj\Debug\Host.csproj.AssemblyReference.cache
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\גלידה\Server\Host\obj\Debug\Host.csproj.CoreCompileInputs.cache
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\גלידה\Server\Host\obj\Debug\Host.csproj.CopyComplete
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\גלידה\Server\Host\obj\Debug\Host.exe
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\גלידה\Server\Host\obj\Debug\Host.pdb
+F:\‏‏תיקיה חדשה\גלידה\Server\Host\obj\Debug\Host.exe
+F:\‏‏תיקיה חדשה\גלידה\Server\Host\obj\Debug\Host.pdb
+C:\Users\user\Pictures\מיכל 😜🌈💘\תכנות\שרת ומנהל\5\Server\Host\obj\Debug\Host.exe
+C:\Users\user\Pictures\מיכל 😜🌈💘\תכנות\שרת ומנהל\5\Server\Host\obj\Debug\Host.pdb
+C:\Users\user\Pictures\מיכל 😜🌈💘\תכנות\שרת ומנהל\5\Server\Host\bin\Debug\Host.exe.config
+C:\Users\user\Pictures\מיכל 😜🌈💘\תכנות\שרת ומנהל\5\Server\Host\bin\Debug\Host.exe
+C:\Users\user\Pictures\מיכל 😜🌈💘\תכנות\שרת ומנהל\5\Server\Host\bin\Debug\Host.pdb
+C:\Users\user\Pictures\מיכל 😜🌈💘\תכנות\שרת ומנהל\5\Server\Host\bin\Debug\Server.dll
+C:\Users\user\Pictures\מיכל 😜🌈💘\תכנות\שרת ומנהל\5\Server\Host\bin\Debug\Model.dll
+C:\Users\user\Pictures\מיכל 😜🌈💘\תכנות\שרת ומנהל\5\Server\Host\bin\Debug\Server.pdb
+C:\Users\user\Pictures\מיכל 😜🌈💘\תכנות\שרת ומנהל\5\Server\Host\bin\Debug\Model.pdb
+C:\Users\user\Pictures\מיכל 😜🌈💘\תכנות\שרת ומנהל\5\Server\Host\obj\Debug\Host.csprojAssemblyReference.cache
+C:\Users\user\Pictures\מיכל 😜🌈💘\תכנות\שרת ומנהל\5\Server\Host\obj\Debug\Host.csproj.CoreCompileInputs.cache
+C:\Users\user\Pictures\מיכל 😜🌈💘\תכנות\שרת ומנהל\5\Server\Host\obj\Debug\Host.csproj.CopyComplete
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\חדש\מהבית\Server\Host\bin\Debug\Host.exe.config
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\חדש\מהבית\Server\Host\bin\Debug\Host.exe
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\חדש\מהבית\Server\Host\bin\Debug\Host.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\חדש\מהבית\Server\Host\bin\Debug\Server.dll
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\חדש\מהבית\Server\Host\bin\Debug\Model.dll
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\חדש\מהבית\Server\Host\bin\Debug\Server.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\חדש\מהבית\Server\Host\bin\Debug\Model.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\חדש\מהבית\Server\Host\obj\Debug\Host.csproj.AssemblyReference.cache
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\חדש\מהבית\Server\Host\obj\Debug\Host.csproj.SuggestedBindingRedirects.cache
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\חדש\מהבית\Server\Host\obj\Debug\Host.csproj.CoreCompileInputs.cache
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\חדש\מהבית\Server\Host\obj\Debug\Host.csproj.CopyComplete
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\חדש\מהבית\Server\Host\obj\Debug\Host.exe
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\חדש\מהבית\Server\Host\obj\Debug\Host.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\Server\Host\bin\Debug\Host.exe.config
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\Server\Host\bin\Debug\Host.exe
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\Server\Host\bin\Debug\Host.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\Server\Host\bin\Debug\Server.dll
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\Server\Host\bin\Debug\Model.dll
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\Server\Host\bin\Debug\ViewModel.dll
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\Server\Host\bin\Debug\Server.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\Server\Host\bin\Debug\Model.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\Server\Host\bin\Debug\ViewModel.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\Server\Host\obj\Debug\Host.csproj.AssemblyReference.cache
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\Server\Host\obj\Debug\Host.csproj.SuggestedBindingRedirects.cache
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\Server\Host\obj\Debug\Host.csproj.CoreCompileInputs.cache
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\Server\Host\obj\Debug\Host.csproj.CopyComplete
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\Server\Host\obj\Debug\Host.exe
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\Server\Host\obj\Debug\Host.pdb
+C:\Users\user\Pictures\מיכל 😜🌈💘\תכנות\nhnnnn\Server\Host\bin\Debug\Host.exe.config
+C:\Users\user\Pictures\מיכל 😜🌈💘\תכנות\nhnnnn\Server\Host\bin\Debug\Host.exe
+C:\Users\user\Pictures\מיכל 😜🌈💘\תכנות\nhnnnn\Server\Host\bin\Debug\Host.pdb
+C:\Users\user\Pictures\מיכל 😜🌈💘\תכנות\nhnnnn\Server\Host\bin\Debug\Server.dll
+C:\Users\user\Pictures\מיכל 😜🌈💘\תכנות\nhnnnn\Server\Host\bin\Debug\Model.dll
+C:\Users\user\Pictures\מיכל 😜🌈💘\תכנות\nhnnnn\Server\Host\bin\Debug\ViewModel.dll
+C:\Users\user\Pictures\מיכל 😜🌈💘\תכנות\nhnnnn\Server\Host\bin\Debug\Server.pdb
+C:\Users\user\Pictures\מיכל 😜🌈💘\תכנות\nhnnnn\Server\Host\bin\Debug\Model.pdb
+C:\Users\user\Pictures\מיכל 😜🌈💘\תכנות\nhnnnn\Server\Host\bin\Debug\ViewModel.pdb
+C:\Users\user\Pictures\מיכל 😜🌈💘\תכנות\nhnnnn\Server\Host\obj\Debug\Host.csprojAssemblyReference.cache
+C:\Users\user\Pictures\מיכל 😜🌈💘\תכנות\nhnnnn\Server\Host\obj\Debug\Host.csproj.CoreCompileInputs.cache
+C:\Users\user\Pictures\מיכל 😜🌈💘\תכנות\nhnnnn\Server\Host\obj\Debug\Host.csproj.CopyComplete
+C:\Users\user\Pictures\מיכל 😜🌈💘\תכנות\nhnnnn\Server\Host\obj\Debug\Host.exe
+C:\Users\user\Pictures\מיכל 😜🌈💘\תכנות\nhnnnn\Server\Host\obj\Debug\Host.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\מיכללללללל\Server\Host\bin\Debug\Host.exe.config
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\מיכללללללל\Server\Host\bin\Debug\Host.exe
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\מיכללללללל\Server\Host\bin\Debug\Host.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\מיכללללללל\Server\Host\bin\Debug\Server.dll
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\מיכללללללל\Server\Host\bin\Debug\Model.dll
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\מיכללללללל\Server\Host\bin\Debug\ViewModel.dll
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\מיכללללללל\Server\Host\bin\Debug\Server.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\מיכללללללל\Server\Host\bin\Debug\Model.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\מיכללללללל\Server\Host\bin\Debug\ViewModel.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\מיכללללללל\Server\Host\obj\Debug\Host.csproj.AssemblyReference.cache
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\מיכללללללל\Server\Host\obj\Debug\Host.csproj.SuggestedBindingRedirects.cache
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\מיכללללללל\Server\Host\obj\Debug\Host.csproj.CoreCompileInputs.cache
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\מיכללללללל\Server\Host\obj\Debug\Host.csproj.CopyComplete
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\מיכללללללל\Server\Host\obj\Debug\Host.exe
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\מיכללללללל\Server\Host\obj\Debug\Host.pdb
+C:\Users\user\Pictures\מיכל 😜🌈💘\תכנות\חופש\מיכללללללל2\Server\Host\bin\Debug\Host.exe.config
+C:\Users\user\Pictures\מיכל 😜🌈💘\תכנות\חופש\מיכללללללל2\Server\Host\bin\Debug\Host.exe
+C:\Users\user\Pictures\מיכל 😜🌈💘\תכנות\חופש\מיכללללללל2\Server\Host\bin\Debug\Host.pdb
+C:\Users\user\Pictures\מיכל 😜🌈💘\תכנות\חופש\מיכללללללל2\Server\Host\bin\Debug\Server.dll
+C:\Users\user\Pictures\מיכל 😜🌈💘\תכנות\חופש\מיכללללללל2\Server\Host\bin\Debug\Model.dll
+C:\Users\user\Pictures\מיכל 😜🌈💘\תכנות\חופש\מיכללללללל2\Server\Host\bin\Debug\ViewModel.dll
+C:\Users\user\Pictures\מיכל 😜🌈💘\תכנות\חופש\מיכללללללל2\Server\Host\bin\Debug\Server.pdb
+C:\Users\user\Pictures\מיכל 😜🌈💘\תכנות\חופש\מיכללללללל2\Server\Host\bin\Debug\Model.pdb
+C:\Users\user\Pictures\מיכל 😜🌈💘\תכנות\חופש\מיכללללללל2\Server\Host\bin\Debug\ViewModel.pdb
+C:\Users\user\Pictures\מיכל 😜🌈💘\תכנות\חופש\מיכללללללל2\Server\Host\obj\Debug\Host.csprojAssemblyReference.cache
+C:\Users\user\Pictures\מיכל 😜🌈💘\תכנות\חופש\מיכללללללל2\Server\Host\obj\Debug\Host.csproj.CoreCompileInputs.cache
+C:\Users\user\Pictures\מיכל 😜🌈💘\תכנות\חופש\מיכללללללל2\Server\Host\obj\Debug\Host.csproj.CopyComplete
+C:\Users\user\Pictures\מיכל 😜🌈💘\תכנות\חופש\מיכללללללל2\Server\Host\obj\Debug\Host.exe
+C:\Users\user\Pictures\מיכל 😜🌈💘\תכנות\חופש\מיכללללללל2\Server\Host\obj\Debug\Host.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\יום שני\Server\Host\bin\Debug\Host.exe.config
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\יום שני\Server\Host\bin\Debug\Host.exe
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\יום שני\Server\Host\bin\Debug\Host.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\יום שני\Server\Host\bin\Debug\Server.dll
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\יום שני\Server\Host\bin\Debug\Model.dll
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\יום שני\Server\Host\bin\Debug\ViewModel.dll
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\יום שני\Server\Host\bin\Debug\Server.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\יום שני\Server\Host\bin\Debug\Model.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\יום שני\Server\Host\bin\Debug\ViewModel.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\יום שני\Server\Host\obj\Debug\Host.csproj.AssemblyReference.cache
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\יום שני\Server\Host\obj\Debug\Host.csproj.SuggestedBindingRedirects.cache
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\יום שני\Server\Host\obj\Debug\Host.csproj.CoreCompileInputs.cache
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\יום שני\Server\Host\obj\Debug\Host.csproj.CopyComplete
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\יום שני\Server\Host\obj\Debug\Host.exe
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\יום שני\Server\Host\obj\Debug\Host.pdb
+E:\‏‏תיקיה חדשה (3)\יום שני\Server\Host\bin\Debug\Host.exe.config
+E:\‏‏תיקיה חדשה (3)\יום שני\Server\Host\bin\Debug\Host.exe
+E:\‏‏תיקיה חדשה (3)\יום שני\Server\Host\bin\Debug\Host.pdb
+E:\‏‏תיקיה חדשה (3)\יום שני\Server\Host\bin\Debug\Server.dll
+E:\‏‏תיקיה חדשה (3)\יום שני\Server\Host\bin\Debug\Model.dll
+E:\‏‏תיקיה חדשה (3)\יום שני\Server\Host\bin\Debug\ViewModel.dll
+E:\‏‏תיקיה חדשה (3)\יום שני\Server\Host\bin\Debug\Server.pdb
+E:\‏‏תיקיה חדשה (3)\יום שני\Server\Host\bin\Debug\Model.pdb
+E:\‏‏תיקיה חדשה (3)\יום שני\Server\Host\bin\Debug\ViewModel.pdb
+E:\‏‏תיקיה חדשה (3)\יום שני\Server\Host\obj\Debug\Host.csprojAssemblyReference.cache
+E:\‏‏תיקיה חדשה (3)\יום שני\Server\Host\obj\Debug\Host.csproj.CoreCompileInputs.cache
+E:\‏‏תיקיה חדשה (3)\יום שני\Server\Host\obj\Debug\Host.csproj.CopyComplete
+E:\‏‏תיקיה חדשה (3)\יום שני\Server\Host\obj\Debug\Host.exe
+E:\‏‏תיקיה חדשה (3)\יום שני\Server\Host\obj\Debug\Host.pdb
+D:\‏‏תיקיה חדשה (3)\יום שני\Server\Host\bin\Debug\Host.exe.config
+D:\‏‏תיקיה חדשה (3)\יום שני\Server\Host\bin\Debug\Host.exe
+D:\‏‏תיקיה חדשה (3)\יום שני\Server\Host\bin\Debug\Host.pdb
+D:\‏‏תיקיה חדשה (3)\יום שני\Server\Host\bin\Debug\Server.dll
+D:\‏‏תיקיה חדשה (3)\יום שני\Server\Host\bin\Debug\Model.dll
+D:\‏‏תיקיה חדשה (3)\יום שני\Server\Host\bin\Debug\ViewModel.dll
+D:\‏‏תיקיה חדשה (3)\יום שני\Server\Host\bin\Debug\Server.pdb
+D:\‏‏תיקיה חדשה (3)\יום שני\Server\Host\bin\Debug\Model.pdb
+D:\‏‏תיקיה חדשה (3)\יום שני\Server\Host\bin\Debug\ViewModel.pdb
+D:\‏‏תיקיה חדשה (3)\יום שני\Server\Host\obj\Debug\Host.csprojAssemblyReference.cache
+D:\‏‏תיקיה חדשה (3)\יום שני\Server\Host\obj\Debug\Host.csproj.CoreCompileInputs.cache
+D:\‏‏תיקיה חדשה (3)\יום שני\Server\Host\obj\Debug\Host.csproj.CopyComplete
+D:\‏‏תיקיה חדשה (3)\יום שני\Server\Host\obj\Debug\Host.exe
+D:\‏‏תיקיה חדשה (3)\יום שני\Server\Host\obj\Debug\Host.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\‏‏תיקיה חדשה (3)\יום שני\Server\Host\bin\Debug\Host.exe.config
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\‏‏תיקיה חדשה (3)\יום שני\Server\Host\bin\Debug\Host.exe
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\‏‏תיקיה חדשה (3)\יום שני\Server\Host\bin\Debug\Host.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\‏‏תיקיה חדשה (3)\יום שני\Server\Host\bin\Debug\Server.dll
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\‏‏תיקיה חדשה (3)\יום שני\Server\Host\bin\Debug\Model.dll
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\‏‏תיקיה חדשה (3)\יום שני\Server\Host\bin\Debug\ViewModel.dll
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\‏‏תיקיה חדשה (3)\יום שני\Server\Host\bin\Debug\Server.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\‏‏תיקיה חדשה (3)\יום שני\Server\Host\bin\Debug\Model.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\‏‏תיקיה חדשה (3)\יום שני\Server\Host\bin\Debug\ViewModel.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\‏‏תיקיה חדשה (3)\יום שני\Server\Host\obj\Debug\Host.csproj.AssemblyReference.cache
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\‏‏תיקיה חדשה (3)\יום שני\Server\Host\obj\Debug\Host.csproj.SuggestedBindingRedirects.cache
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\‏‏תיקיה חדשה (3)\יום שני\Server\Host\obj\Debug\Host.csproj.CoreCompileInputs.cache
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\‏‏תיקיה חדשה (3)\יום שני\Server\Host\obj\Debug\Host.csproj.CopyComplete
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\‏‏תיקיה חדשה (3)\יום שני\Server\Host\obj\Debug\Host.exe
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\‏‏תיקיה חדשה (3)\יום שני\Server\Host\obj\Debug\Host.pdb
+D:\לעבוד בפסח\Server\Host\bin\Debug\Host.exe.config
+D:\לעבוד בפסח\Server\Host\bin\Debug\Host.exe
+D:\לעבוד בפסח\Server\Host\bin\Debug\Host.pdb
+D:\לעבוד בפסח\Server\Host\bin\Debug\Server.dll
+D:\לעבוד בפסח\Server\Host\bin\Debug\Model.dll
+D:\לעבוד בפסח\Server\Host\bin\Debug\ViewModel.dll
+D:\לעבוד בפסח\Server\Host\bin\Debug\Server.pdb
+D:\לעבוד בפסח\Server\Host\bin\Debug\Model.pdb
+D:\לעבוד בפסח\Server\Host\bin\Debug\ViewModel.pdb
+D:\לעבוד בפסח\Server\Host\obj\Debug\Host.csprojAssemblyReference.cache
+D:\לעבוד בפסח\Server\Host\obj\Debug\Host.csproj.CoreCompileInputs.cache
+D:\לעבוד בפסח\Server\Host\obj\Debug\Host.csproj.CopyComplete
+D:\לעבוד בפסח\Server\Host\obj\Debug\Host.exe
+D:\לעבוד בפסח\Server\Host\obj\Debug\Host.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\לעבוד בפסח\Server\Host\bin\Debug\Host.exe.config
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\לעבוד בפסח\Server\Host\bin\Debug\Host.exe
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\לעבוד בפסח\Server\Host\bin\Debug\Host.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\לעבוד בפסח\Server\Host\bin\Debug\Server.dll
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\לעבוד בפסח\Server\Host\bin\Debug\Model.dll
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\לעבוד בפסח\Server\Host\bin\Debug\ViewModel.dll
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\לעבוד בפסח\Server\Host\bin\Debug\Server.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\לעבוד בפסח\Server\Host\bin\Debug\Model.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\לעבוד בפסח\Server\Host\bin\Debug\ViewModel.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\לעבוד בפסח\Server\Host\obj\Debug\Host.csproj.AssemblyReference.cache
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\לעבוד בפסח\Server\Host\obj\Debug\Host.csproj.SuggestedBindingRedirects.cache
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\לעבוד בפסח\Server\Host\obj\Debug\Host.csproj.CoreCompileInputs.cache
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\לעבוד בפסח\Server\Host\obj\Debug\Host.csproj.CopyComplete
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\לעבוד בפסח\Server\Host\obj\Debug\Host.exe
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\לעבוד בפסח\Server\Host\obj\Debug\Host.pdb
+D:\25.4\Server\Host\bin\Debug\Host.exe.config
+D:\25.4\Server\Host\bin\Debug\Host.exe
+D:\25.4\Server\Host\bin\Debug\Host.pdb
+D:\25.4\Server\Host\bin\Debug\Server.dll
+D:\25.4\Server\Host\bin\Debug\Model.dll
+D:\25.4\Server\Host\bin\Debug\ViewModel.dll
+D:\25.4\Server\Host\bin\Debug\Server.pdb
+D:\25.4\Server\Host\bin\Debug\Model.pdb
+D:\25.4\Server\Host\bin\Debug\ViewModel.pdb
+D:\25.4\Server\Host\obj\Debug\Host.csprojAssemblyReference.cache
+D:\25.4\Server\Host\obj\Debug\Host.csproj.CoreCompileInputs.cache
+D:\25.4\Server\Host\obj\Debug\Host.csproj.CopyComplete
+D:\25.4\Server\Host\obj\Debug\Host.exe
+D:\25.4\Server\Host\obj\Debug\Host.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\01.05\Server\Host\bin\Debug\Host.exe.config
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\01.05\Server\Host\bin\Debug\Host.exe
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\01.05\Server\Host\bin\Debug\Host.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\01.05\Server\Host\bin\Debug\Server.dll
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\01.05\Server\Host\bin\Debug\Model.dll
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\01.05\Server\Host\bin\Debug\ViewModel.dll
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\01.05\Server\Host\bin\Debug\Server.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\01.05\Server\Host\bin\Debug\Model.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\01.05\Server\Host\bin\Debug\ViewModel.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\01.05\Server\Host\obj\Debug\Host.csproj.AssemblyReference.cache
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\01.05\Server\Host\obj\Debug\Host.csproj.SuggestedBindingRedirects.cache
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\01.05\Server\Host\obj\Debug\Host.csproj.CoreCompileInputs.cache
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\01.05\Server\Host\obj\Debug\Host.csproj.CopyComplete
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\01.05\Server\Host\obj\Debug\Host.exe
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\01.05\Server\Host\obj\Debug\Host.pdb
+D:\2.5\Server\Host\bin\Debug\Host.exe.config
+D:\2.5\Server\Host\bin\Debug\Host.exe
+D:\2.5\Server\Host\bin\Debug\Host.pdb
+D:\2.5\Server\Host\bin\Debug\Server.dll
+D:\2.5\Server\Host\bin\Debug\Model.dll
+D:\2.5\Server\Host\bin\Debug\ViewModel.dll
+D:\2.5\Server\Host\bin\Debug\Server.pdb
+D:\2.5\Server\Host\bin\Debug\Model.pdb
+D:\2.5\Server\Host\bin\Debug\ViewModel.pdb
+D:\2.5\Server\Host\obj\Debug\Host.csprojAssemblyReference.cache
+D:\2.5\Server\Host\obj\Debug\Host.csproj.CoreCompileInputs.cache
+D:\2.5\Server\Host\obj\Debug\Host.csproj.CopyComplete
+D:\2.5\Server\Host\obj\Debug\Host.exe
+D:\2.5\Server\Host\obj\Debug\Host.pdb
+D:\09.05\Server\Host\bin\Debug\Host.exe.config
+D:\09.05\Server\Host\bin\Debug\Host.exe
+D:\09.05\Server\Host\bin\Debug\Host.pdb
+D:\09.05\Server\Host\bin\Debug\Server.dll
+D:\09.05\Server\Host\bin\Debug\Model.dll
+D:\09.05\Server\Host\bin\Debug\ViewModel.dll
+D:\09.05\Server\Host\bin\Debug\Server.pdb
+D:\09.05\Server\Host\bin\Debug\Model.pdb
+D:\09.05\Server\Host\bin\Debug\ViewModel.pdb
+D:\09.05\Server\Host\obj\Debug\Host.csprojAssemblyReference.cache
+D:\09.05\Server\Host\obj\Debug\Host.csproj.CoreCompileInputs.cache
+D:\09.05\Server\Host\obj\Debug\Host.csproj.CopyComplete
+D:\09.05\Server\Host\obj\Debug\Host.exe
+D:\09.05\Server\Host\obj\Debug\Host.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\09.05\Server\Host\bin\Debug\Host.exe.config
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\09.05\Server\Host\bin\Debug\Host.exe
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\09.05\Server\Host\bin\Debug\Host.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\09.05\Server\Host\bin\Debug\Server.dll
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\09.05\Server\Host\bin\Debug\Model.dll
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\09.05\Server\Host\bin\Debug\ViewModel.dll
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\09.05\Server\Host\bin\Debug\Server.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\09.05\Server\Host\bin\Debug\Model.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\09.05\Server\Host\bin\Debug\ViewModel.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\09.05\Server\Host\obj\Debug\Host.csproj.AssemblyReference.cache
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\09.05\Server\Host\obj\Debug\Host.csproj.SuggestedBindingRedirects.cache
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\09.05\Server\Host\obj\Debug\Host.csproj.CoreCompileInputs.cache
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\09.05\Server\Host\obj\Debug\Host.csproj.CopyComplete
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\09.05\Server\Host\obj\Debug\Host.exe
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\09.05\Server\Host\obj\Debug\Host.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\16.05\Server\Host\bin\Debug\Host.exe.config
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\16.05\Server\Host\bin\Debug\Host.exe
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\16.05\Server\Host\bin\Debug\Host.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\16.05\Server\Host\bin\Debug\Server.dll
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\16.05\Server\Host\bin\Debug\Model.dll
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\16.05\Server\Host\bin\Debug\ViewModel.dll
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\16.05\Server\Host\bin\Debug\Server.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\16.05\Server\Host\bin\Debug\Model.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\16.05\Server\Host\bin\Debug\ViewModel.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\16.05\Server\Host\obj\Debug\Host.csprojAssemblyReference.cache
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\16.05\Server\Host\obj\Debug\Host.csproj.CoreCompileInputs.cache
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\16.05\Server\Host\obj\Debug\Host.csproj.CopyComplete
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\16.05\Server\Host\obj\Debug\Host.exe
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\16.05\Server\Host\obj\Debug\Host.pdb
+D:\16.050\16.05\Server\Host\bin\Debug\Host.exe.config
+D:\16.050\16.05\Server\Host\bin\Debug\Host.exe
+D:\16.050\16.05\Server\Host\bin\Debug\Host.pdb
+D:\16.050\16.05\Server\Host\bin\Debug\Server.dll
+D:\16.050\16.05\Server\Host\bin\Debug\Model.dll
+D:\16.050\16.05\Server\Host\bin\Debug\ViewModel.dll
+D:\16.050\16.05\Server\Host\bin\Debug\Server.pdb
+D:\16.050\16.05\Server\Host\bin\Debug\Model.pdb
+D:\16.050\16.05\Server\Host\bin\Debug\ViewModel.pdb
+D:\16.050\16.05\Server\Host\obj\Debug\Host.csprojAssemblyReference.cache
+D:\16.050\16.05\Server\Host\obj\Debug\Host.csproj.CoreCompileInputs.cache
+D:\16.050\16.05\Server\Host\obj\Debug\Host.csproj.CopyComplete
+D:\16.050\16.05\Server\Host\obj\Debug\Host.exe
+D:\16.050\16.05\Server\Host\obj\Debug\Host.pdb
+E:\16.050\16.05\Server\Host\bin\Debug\Host.exe.config
+E:\16.050\16.05\Server\Host\bin\Debug\Host.exe
+E:\16.050\16.05\Server\Host\bin\Debug\Host.pdb
+E:\16.050\16.05\Server\Host\bin\Debug\Server.dll
+E:\16.050\16.05\Server\Host\bin\Debug\Model.dll
+E:\16.050\16.05\Server\Host\bin\Debug\ViewModel.dll
+E:\16.050\16.05\Server\Host\bin\Debug\Server.pdb
+E:\16.050\16.05\Server\Host\bin\Debug\Model.pdb
+E:\16.050\16.05\Server\Host\bin\Debug\ViewModel.pdb
+E:\16.050\16.05\Server\Host\obj\Debug\Host.csprojAssemblyReference.cache
+E:\16.050\16.05\Server\Host\obj\Debug\Host.csproj.CoreCompileInputs.cache
+E:\16.050\16.05\Server\Host\obj\Debug\Host.csproj.CopyComplete
+E:\16.050\16.05\Server\Host\obj\Debug\Host.exe
+E:\16.050\16.05\Server\Host\obj\Debug\Host.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\‏‏תיקיה חדשה (2)\16.050\16.05\Server\Host\bin\Debug\Host.exe.config
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\‏‏תיקיה חדשה (2)\16.050\16.05\Server\Host\bin\Debug\Host.exe
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\‏‏תיקיה חדשה (2)\16.050\16.05\Server\Host\bin\Debug\Host.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\‏‏תיקיה חדשה (2)\16.050\16.05\Server\Host\bin\Debug\Server.dll
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\‏‏תיקיה חדשה (2)\16.050\16.05\Server\Host\bin\Debug\Model.dll
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\‏‏תיקיה חדשה (2)\16.050\16.05\Server\Host\bin\Debug\ViewModel.dll
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\‏‏תיקיה חדשה (2)\16.050\16.05\Server\Host\bin\Debug\Server.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\‏‏תיקיה חדשה (2)\16.050\16.05\Server\Host\bin\Debug\Model.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\‏‏תיקיה חדשה (2)\16.050\16.05\Server\Host\bin\Debug\ViewModel.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\‏‏תיקיה חדשה (2)\16.050\16.05\Server\Host\obj\Debug\Host.csproj.AssemblyReference.cache
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\‏‏תיקיה חדשה (2)\16.050\16.05\Server\Host\obj\Debug\Host.csproj.SuggestedBindingRedirects.cache
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\‏‏תיקיה חדשה (2)\16.050\16.05\Server\Host\obj\Debug\Host.csproj.CoreCompileInputs.cache
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\‏‏תיקיה חדשה (2)\16.050\16.05\Server\Host\obj\Debug\Host.csproj.CopyComplete
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\‏‏תיקיה חדשה (2)\16.050\16.05\Server\Host\obj\Debug\Host.exe
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\‏‏תיקיה חדשה (2)\16.050\16.05\Server\Host\obj\Debug\Host.pdb
+E:\08.06\מיכל\Server\Host\bin\Debug\Host.exe.config
+E:\08.06\מיכל\Server\Host\bin\Debug\Host.exe
+E:\08.06\מיכל\Server\Host\bin\Debug\Host.pdb
+E:\08.06\מיכל\Server\Host\bin\Debug\Server.dll
+E:\08.06\מיכל\Server\Host\bin\Debug\Model.dll
+E:\08.06\מיכל\Server\Host\bin\Debug\ViewModel.dll
+E:\08.06\מיכל\Server\Host\bin\Debug\Server.pdb
+E:\08.06\מיכל\Server\Host\bin\Debug\Model.pdb
+E:\08.06\מיכל\Server\Host\bin\Debug\ViewModel.pdb
+E:\08.06\מיכל\Server\Host\obj\Debug\Host.csprojAssemblyReference.cache
+E:\08.06\מיכל\Server\Host\obj\Debug\Host.csproj.CoreCompileInputs.cache
+E:\08.06\מיכל\Server\Host\obj\Debug\Host.csproj.CopyComplete
+E:\08.06\מיכל\Server\Host\obj\Debug\Host.exe
+E:\08.06\מיכל\Server\Host\obj\Debug\Host.pdb
+D:\08.06\מיכל\Server\Host\bin\Debug\Host.exe.config
+D:\08.06\מיכל\Server\Host\bin\Debug\Host.exe
+D:\08.06\מיכל\Server\Host\bin\Debug\Host.pdb
+D:\08.06\מיכל\Server\Host\bin\Debug\Server.dll
+D:\08.06\מיכל\Server\Host\bin\Debug\Model.dll
+D:\08.06\מיכל\Server\Host\bin\Debug\ViewModel.dll
+D:\08.06\מיכל\Server\Host\bin\Debug\Server.pdb
+D:\08.06\מיכל\Server\Host\bin\Debug\Model.pdb
+D:\08.06\מיכל\Server\Host\bin\Debug\ViewModel.pdb
+D:\08.06\מיכל\Server\Host\obj\Debug\Host.csprojAssemblyReference.cache
+D:\08.06\מיכל\Server\Host\obj\Debug\Host.csproj.CoreCompileInputs.cache
+D:\08.06\מיכל\Server\Host\obj\Debug\Host.csproj.CopyComplete
+D:\08.06\מיכל\Server\Host\obj\Debug\Host.exe
+D:\08.06\מיכל\Server\Host\obj\Debug\Host.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\מיכל\Server\Host\bin\Debug\Host.exe.config
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\מיכל\Server\Host\bin\Debug\Host.exe
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\מיכל\Server\Host\bin\Debug\Host.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\מיכל\Server\Host\bin\Debug\Server.dll
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\מיכל\Server\Host\bin\Debug\Model.dll
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\מיכל\Server\Host\bin\Debug\ViewModel.dll
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\מיכל\Server\Host\bin\Debug\Server.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\מיכל\Server\Host\bin\Debug\Model.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\מיכל\Server\Host\bin\Debug\ViewModel.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\מיכל\Server\Host\obj\Debug\Host.csprojAssemblyReference.cache
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\מיכל\Server\Host\obj\Debug\Host.csproj.CoreCompileInputs.cache
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\מיכל\Server\Host\obj\Debug\Host.csproj.CopyComplete
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\מיכל\Server\Host\obj\Debug\Host.exe
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\מיכל\Server\Host\obj\Debug\Host.pdb
+D:\‏‏תיקיה חדשה\Server\Host\bin\Debug\Host.exe.config
+D:\‏‏תיקיה חדשה\Server\Host\bin\Debug\Host.exe
+D:\‏‏תיקיה חדשה\Server\Host\bin\Debug\Host.pdb
+D:\‏‏תיקיה חדשה\Server\Host\bin\Debug\Server.dll
+D:\‏‏תיקיה חדשה\Server\Host\bin\Debug\Model.dll
+D:\‏‏תיקיה חדשה\Server\Host\bin\Debug\ViewModel.dll
+D:\‏‏תיקיה חדשה\Server\Host\bin\Debug\Server.pdb
+D:\‏‏תיקיה חדשה\Server\Host\bin\Debug\Model.pdb
+D:\‏‏תיקיה חדשה\Server\Host\bin\Debug\ViewModel.pdb
+D:\‏‏תיקיה חדשה\Server\Host\obj\Debug\Host.csprojAssemblyReference.cache
+D:\‏‏תיקיה חדשה\Server\Host\obj\Debug\Host.csproj.CoreCompileInputs.cache
+D:\‏‏תיקיה חדשה\Server\Host\obj\Debug\Host.csproj.CopyComplete
+D:\‏‏תיקיה חדשה\Server\Host\obj\Debug\Host.exe
+D:\‏‏תיקיה חדשה\Server\Host\obj\Debug\Host.pdb
+D:\27.06\Server\Host\bin\Debug\Host.exe.config
+D:\27.06\Server\Host\bin\Debug\Host.exe
+D:\27.06\Server\Host\bin\Debug\Host.pdb
+D:\27.06\Server\Host\bin\Debug\Server.dll
+D:\27.06\Server\Host\bin\Debug\Model.dll
+D:\27.06\Server\Host\bin\Debug\ViewModel.dll
+D:\27.06\Server\Host\bin\Debug\Server.pdb
+D:\27.06\Server\Host\bin\Debug\Model.pdb
+D:\27.06\Server\Host\bin\Debug\ViewModel.pdb
+D:\27.06\Server\Host\obj\Debug\Host.csprojAssemblyReference.cache
+D:\27.06\Server\Host\obj\Debug\Host.csproj.CoreCompileInputs.cache
+D:\27.06\Server\Host\obj\Debug\Host.csproj.CopyComplete
+D:\27.06\Server\Host\obj\Debug\Host.exe
+D:\27.06\Server\Host\obj\Debug\Host.pdb
+D:\27.06\‏‏תיקיה חדשה\Server\Host\bin\Debug\Host.exe.config
+D:\27.06\‏‏תיקיה חדשה\Server\Host\bin\Debug\Host.exe
+D:\27.06\‏‏תיקיה חדשה\Server\Host\bin\Debug\Host.pdb
+D:\27.06\‏‏תיקיה חדשה\Server\Host\bin\Debug\Server.dll
+D:\27.06\‏‏תיקיה חדשה\Server\Host\bin\Debug\Model.dll
+D:\27.06\‏‏תיקיה חדשה\Server\Host\bin\Debug\ViewModel.dll
+D:\27.06\‏‏תיקיה חדשה\Server\Host\bin\Debug\Server.pdb
+D:\27.06\‏‏תיקיה חדשה\Server\Host\bin\Debug\Model.pdb
+D:\27.06\‏‏תיקיה חדשה\Server\Host\bin\Debug\ViewModel.pdb
+D:\27.06\‏‏תיקיה חדשה\Server\Host\obj\Debug\Host.csprojAssemblyReference.cache
+D:\27.06\‏‏תיקיה חדשה\Server\Host\obj\Debug\Host.csproj.CoreCompileInputs.cache
+D:\27.06\‏‏תיקיה חדשה\Server\Host\obj\Debug\Host.csproj.CopyComplete
+D:\27.06\‏‏תיקיה חדשה\Server\Host\obj\Debug\Host.exe
+D:\27.06\‏‏תיקיה חדשה\Server\Host\obj\Debug\Host.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\29.06\‏‏תיקיה חדשה\Server\Host\bin\Debug\Host.exe.config
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\29.06\‏‏תיקיה חדשה\Server\Host\bin\Debug\Host.exe
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\29.06\‏‏תיקיה חדשה\Server\Host\bin\Debug\Host.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\29.06\‏‏תיקיה חדשה\Server\Host\bin\Debug\Server.dll
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\29.06\‏‏תיקיה חדשה\Server\Host\bin\Debug\Model.dll
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\29.06\‏‏תיקיה חדשה\Server\Host\bin\Debug\ViewModel.dll
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\29.06\‏‏תיקיה חדשה\Server\Host\bin\Debug\Server.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\29.06\‏‏תיקיה חדשה\Server\Host\bin\Debug\Model.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\29.06\‏‏תיקיה חדשה\Server\Host\bin\Debug\ViewModel.pdb
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\29.06\‏‏תיקיה חדשה\Server\Host\obj\Debug\Host.csproj.AssemblyReference.cache
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\29.06\‏‏תיקיה חדשה\Server\Host\obj\Debug\Host.csproj.SuggestedBindingRedirects.cache
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\29.06\‏‏תיקיה חדשה\Server\Host\obj\Debug\Host.csproj.CoreCompileInputs.cache
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\29.06\‏‏תיקיה חדשה\Server\Host\obj\Debug\Host.csproj.CopyComplete
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\29.06\‏‏תיקיה חדשה\Server\Host\obj\Debug\Host.exe
+H:\כתה יב תכנות תשפג\יב 2\מיכל קרני\29.06\‏‏תיקיה חדשה\Server\Host\obj\Debug\Host.pdb
+C:\Users\user\Pictures\תכנות\יב\הפרויקט\הפרויקט\Server\Host\bin\Debug\Host.exe.config
+C:\Users\user\Pictures\תכנות\יב\הפרויקט\הפרויקט\Server\Host\bin\Debug\Host.exe
+C:\Users\user\Pictures\תכנות\יב\הפרויקט\הפרויקט\Server\Host\bin\Debug\Host.pdb
+C:\Users\user\Pictures\תכנות\יב\הפרויקט\הפרויקט\Server\Host\bin\Debug\Server.dll
+C:\Users\user\Pictures\תכנות\יב\הפרויקט\הפרויקט\Server\Host\bin\Debug\Model.dll
+C:\Users\user\Pictures\תכנות\יב\הפרויקט\הפרויקט\Server\Host\bin\Debug\ViewModel.dll
+C:\Users\user\Pictures\תכנות\יב\הפרויקט\הפרויקט\Server\Host\bin\Debug\Server.pdb
+C:\Users\user\Pictures\תכנות\יב\הפרויקט\הפרויקט\Server\Host\bin\Debug\Model.pdb
+C:\Users\user\Pictures\תכנות\יב\הפרויקט\הפרויקט\Server\Host\bin\Debug\ViewModel.pdb
+C:\Users\user\Pictures\תכנות\יב\הפרויקט\הפרויקט\Server\Host\obj\Debug\Host.csproj.AssemblyReference.cache
+C:\Users\user\Pictures\תכנות\יב\הפרויקט\הפרויקט\Server\Host\obj\Debug\Host.csproj.CoreCompileInputs.cache
+C:\Users\user\Pictures\תכנות\יב\הפרויקט\הפרויקט\Server\Host\obj\Debug\Host.csproj.Up2Date
+C:\Users\user\Pictures\תכנות\יב\הפרויקט\הפרויקט\Server\Host\obj\Debug\Host.exe
+C:\Users\user\Pictures\תכנות\יב\הפרויקט\הפרויקט\Server\Host\obj\Debug\Host.pdb

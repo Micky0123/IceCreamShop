@@ -1,0 +1,25 @@
+﻿<Page x:Class="IceCreamShop.UserControl18"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:IceCreamShop"
+             mc:Ignorable="d" 
+             d:DesignHeight="450" d:DesignWidth="800" Title="UserControl18" >
+
+    <Grid FlowDirection="RightToLeft">
+        <ListView x:Name="LVSDetailTypeIng">
+            <ListView.View>
+                <GridView >
+                    <!--<GridViewColumn Header="קוד מנה" DisplayMemberBinding="{Binding MealCode.MealCode}"/>-->
+                    <!--<GridViewColumn Header=" קוד הזמנה" DisplayMemberBinding="{Binding OrderCode.OrderCode}"/>-->
+                    <GridViewColumn Header="שם מנה" DisplayMemberBinding="{Binding MealCode.MealName }"/>
+                    <GridViewColumn Header="כמות לבחירה" DisplayMemberBinding="{Binding Amount}"/>
+                    <GridViewColumn Header="מחיר" DisplayMemberBinding="{Binding Price}" x:Name="p"/>
+                    <!--//להוסיף כמות וסהכ-->
+                </GridView>
+            </ListView.View>
+        </ListView>
+    </Grid>
+
+</Page>

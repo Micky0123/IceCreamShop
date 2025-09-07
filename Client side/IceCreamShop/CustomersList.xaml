@@ -1,0 +1,60 @@
+﻿<Page x:Class="IceCreamShop.CustomersList"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:IceCreamShop"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800" Loaded="Page_Loaded"
+      Title="CustomersList"  Background="{x:Null}">
+    <ScrollViewer>
+    <Grid >
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="30"/>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="30"/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="30"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <StackPanel FlowDirection="RightToLeft"  Grid.Column="2" Grid.Row="1">
+            <Expander Header="חיפוש ">
+                <StackPanel Orientation="Horizontal" Background="White">
+                    <!--<TextBlock Text="שם פרטי"/>
+                <TextBox x:Name="txtFN" Width="9"/>
+                <TextBlock Text="שם משפחה"/>
+                <TextBox x:Name="txtLN" Width="10"/>
+                <TextBlock Text="טלפון"/>
+                <TextBox x:Name="txtP" Width="7"/>
+                <Button x:Name="txtSearch" Content="חפש" Click="Button_Click"/>-->
+                    <TextBox x:Name="txtSearch"  TextChanged="txtSearch_TextChanged" Width="150"/>
+                    <TextBlock Text="חפש"/>
+                </StackPanel>
+            </Expander>
+            <ListView x:Name="LVScustomer" FlowDirection="RightToLeft" SelectionChanged="LVScustomer_SelectionChanged" MouseDoubleClick="LVScustomer_MouseDoubleClick" >
+                <ListView.View>
+                    <GridView>
+                        <GridViewColumn Header="ת.ז" DisplayMemberBinding="{Binding CustomerId}"/>
+                        <GridViewColumn Header="שם פרטי" DisplayMemberBinding="{Binding PrivateName}"/>
+                        <GridViewColumn Header="שם משפחה" DisplayMemberBinding="{Binding LastName}"/>
+                        <GridViewColumn Header="טלפון" DisplayMemberBinding="{Binding Phone}"/>
+                        <!--<GridViewColumn Header="צורת תשלום" DisplayMemberBinding="{Binding PaymentMethod}"/>-->
+                            <GridViewColumn Header="קוד לקוח" DisplayMemberBinding="{Binding CustomerCode}"/>
+                            <GridViewColumn Header="פעיל" DisplayMemberBinding="{Binding Active}"/>
+                        </GridView>
+                </ListView.View>
+            </ListView>
+            <TextBlock x:Name="txtmessenge" Foreground="Red" HorizontalAlignment="Center" Width="120" />
+            <TextBlock Text=" " />
+            <WrapPanel>
+            <Button Content="הוספת לקוח" Click="Button_Click_1"  Width="80" Height="40"  />
+            <TextBlock Text=" " />
+            <Button Content="מחיקה" Name="delete" Click="delete_Click" Width="80" Height="40" />
+            </WrapPanel>
+        </StackPanel>   
+    </Grid>
+    </ScrollViewer>
+</Page>

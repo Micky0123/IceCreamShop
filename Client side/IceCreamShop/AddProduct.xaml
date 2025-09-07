@@ -1,0 +1,82 @@
+﻿<Page x:Class="IceCreamShop.AddProduct"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+      xmlns:local="clr-namespace:IceCreamShop"
+      mc:Ignorable="d"
+      d:DesignHeight="450" d:DesignWidth="800" Background="{x:Null}"
+      Title="AddProduct">
+  
+
+ 
+
+    <Grid FlowDirection="LeftToRight" ShowGridLines="False">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="60"/>
+            <RowDefinition Height="45"/>
+            <RowDefinition Height="30"/>
+            <RowDefinition Height="45"/>
+            <RowDefinition Height="30"/>
+            <RowDefinition Height="45"/>
+            <RowDefinition Height="30"/>
+            <RowDefinition Height="45"/>
+            <RowDefinition Height="45"/>
+            <RowDefinition Height="23"/>
+            <RowDefinition/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="30"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="180"/>
+            <ColumnDefinition Width="2*"/>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="Auto"/>
+            <ColumnDefinition Width="200"/>
+        </Grid.ColumnDefinitions>
+        <Label Content="הזן פרטי מוצר" Grid.Row="0" Grid.Column="2" HorizontalAlignment="Center" FontSize="26"  Width="135" VerticalAlignment="Center" />
+        <Label Content= " :שם המוצר" HorizontalAlignment="Right"  Grid.Row="1" Grid.Column="3" FontSize="22"/>
+        <TextBox x:Name="name"  Grid.Column="2" Grid.Row="1"  TextAlignment="Right" >
+            <Binding Path="ProductName">
+                <Binding.ValidationRules>
+                    <local:ValidationHebrow/>
+                </Binding.ValidationRules>
+            </Binding>
+        </TextBox>
+        <Label Content= " :מחיר" HorizontalAlignment="Right" Grid.Row="3" Grid.Column="3" FontSize="22" />
+        <TextBox x:Name="price" Grid.Row="3" Grid.Column="2"  Text="{Binding Price}"  TextAlignment="Right"/>
+        <Label Content= " :זמינות" HorizontalAlignment="Right" Grid.Row="5" Grid.Column="3" FontSize="22" />
+        <StackPanel Grid.Row="5" Grid.Column="2" HorizontalAlignment="Right" >
+            <RadioButton Content="כן" IsChecked="{Binding Available}" FontSize="20" x:Name="check" Checked="check_Checked" Unchecked="check_Unchecked"/>
+            <RadioButton Content="לא" HorizontalAlignment="Right" FontSize="20"/>
+        </StackPanel>
+        <Label Content="פעיל" Grid.Row="7" Grid.Column="3" FontSize="22" HorizontalAlignment="Right"/>
+        <!--<WrapPanel Grid.Row="7" Grid.Column="2"  Grid.RowSpan="2">
+            <Button Content="להוספת תמונה" Click="Button_Click" Height="50" Width="85"/>
+            <Image x:Name="image1" Height="50" Width="85">
+                <Image.Source>
+                    <Binding Path="Picture1">
+                        <Binding.Converter>
+                            <local:ImageConverter/>
+                        </Binding.Converter>
+                    </Binding>
+                </Image.Source>
+            </Image>
+        </WrapPanel>-->
+        <!--//להוסיף תמונה-->
+        <Label Content=":כמות" Grid.Row="8" Grid.Column="3" FontSize="22" HorizontalAlignment="Right" Visibility="Collapsed" Name="sum2"/>
+        <TextBox  x:Name="UnitsInStock"   Grid.Column="2" Grid.Row="8"  TextAlignment="Right" Visibility="Collapsed">
+            <Binding Path="UnitsInStock">
+
+            </Binding>
+        </TextBox>
+        <TextBlock Text="קבע כמות במלאי" x:Name="txtmassege" Visibility="Collapsed" Grid.Row="10" Grid.Column="3"/>
+        <StackPanel Grid.Row="7" Grid.Column="2" HorizontalAlignment="Right">
+            <RadioButton Content="כן" IsChecked="{Binding Active}" />
+            <RadioButton Content="לא" IsChecked="False"/>
+        </StackPanel>
+        <Button  x:Name="save" Grid.Row="10" Grid.Column="2" Click="save_Click" Height="45"  BorderBrush="Black" Foreground="Black" Background="#FFECD2D5"/>
+        <TextBlock Foreground="Red" Name="message" Grid.Row="8" Grid.Column="2" VerticalAlignment="Bottom" />
+
+    </Grid>
+</Page>

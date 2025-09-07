@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://schemas.datacontract.org/2004/07/Model" elementFormDefault="qualified" targetNamespace="http://schemas.datacontract.org/2004/07/Model" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:complexType name="MyOrders">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:BaseEntity">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="CustomerCode" nillable="true" type="tns:Customers" />
+          <xs:element minOccurs="0" name="DateAndTime" type="xs:dateTime" />
+          <xs:element minOccurs="0" name="FinalPrice" type="xs:double" />
+          <xs:element minOccurs="0" name="OrderCode" type="xs:int" />
+          <xs:element minOccurs="0" name="PaymentMethod" nillable="true" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="MyOrders" nillable="true" type="tns:MyOrders" />
+  <xs:complexType name="BaseEntity">
+    <xs:sequence />
+  </xs:complexType>
+  <xs:element name="BaseEntity" nillable="true" type="tns:BaseEntity" />
+  <xs:complexType name="Customers">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:BaseEntity">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="Active" type="xs:boolean" />
+          <xs:element minOccurs="0" name="CustomerCode" type="xs:int" />
+          <xs:element minOccurs="0" name="CustomerId" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="LastName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Phone" type="xs:int" />
+          <xs:element minOccurs="0" name="PrivateName" nillable="true" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="Customers" nillable="true" type="tns:Customers" />
+  <xs:complexType name="ArrayOfMyOrders">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="MyOrders" nillable="true" type="tns:MyOrders" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfMyOrders" nillable="true" type="tns:ArrayOfMyOrders" />
+  <xs:complexType name="DetailMeal">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:BaseEntity">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="Amount" type="xs:int" />
+          <xs:element minOccurs="0" name="DetailMealCode" type="xs:int" />
+          <xs:element minOccurs="0" name="MealCode" nillable="true" type="tns:Meal" />
+          <xs:element minOccurs="0" name="OrderCode" nillable="true" type="tns:MyOrders" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="DetailMeal" nillable="true" type="tns:DetailMeal" />
+  <xs:complexType name="Meal">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:BaseEntity">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="Active" type="xs:boolean" />
+          <xs:element minOccurs="0" name="Available" type="xs:boolean" />
+          <xs:element minOccurs="0" name="MealCode" type="xs:int" />
+          <xs:element minOccurs="0" name="MealName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="MyText" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Picture2" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Price" type="xs:double" />
+          <xs:element minOccurs="0" name="UnitsInStock" type="xs:int" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="Meal" nillable="true" type="tns:Meal" />
+  <xs:complexType name="ArrayOfProduct">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Product" nillable="true" type="tns:Product" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfProduct" nillable="true" type="tns:ArrayOfProduct" />
+  <xs:complexType name="Product">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:BaseEntity">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="Active" type="xs:boolean" />
+          <xs:element minOccurs="0" name="Available" type="xs:boolean" />
+          <xs:element minOccurs="0" name="Price" type="xs:double" />
+          <xs:element minOccurs="0" name="ProductCode" type="xs:int" />
+          <xs:element minOccurs="0" name="ProductName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="UnitsInStock" type="xs:int" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="Product" nillable="true" type="tns:Product" />
+  <xs:complexType name="ArrayOfCustomers">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Customers" nillable="true" type="tns:Customers" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfCustomers" nillable="true" type="tns:ArrayOfCustomers" />
+  <xs:complexType name="ArrayOfMeal">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Meal" nillable="true" type="tns:Meal" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfMeal" nillable="true" type="tns:ArrayOfMeal" />
+  <xs:complexType name="ArrayOfIngredient">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Ingredient" nillable="true" type="tns:Ingredient" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfIngredient" nillable="true" type="tns:ArrayOfIngredient" />
+  <xs:complexType name="Ingredient">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:BaseEntity">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="Active" type="xs:boolean" />
+          <xs:element minOccurs="0" name="Available" type="xs:boolean" />
+          <xs:element minOccurs="0" name="IngredientCode" type="xs:int" />
+          <xs:element minOccurs="0" name="IngredientName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="TypeIngCode" nillable="true" type="tns:TypeIngredient" />
+          <xs:element minOccurs="0" name="UnitsInStock" type="xs:int" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="Ingredient" nillable="true" type="tns:Ingredient" />
+  <xs:complexType name="TypeIngredient">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:BaseEntity">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="Active" type="xs:boolean" />
+          <xs:element minOccurs="0" name="TypeIngCode" type="xs:int" />
+          <xs:element minOccurs="0" name="TypeIngName" nillable="true" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="TypeIngredient" nillable="true" type="tns:TypeIngredient" />
+  <xs:complexType name="ArrayOfDetailIngredient">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="DetailIngredient" nillable="true" type="tns:DetailIngredient" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfDetailIngredient" nillable="true" type="tns:ArrayOfDetailIngredient" />
+  <xs:complexType name="DetailIngredient">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:BaseEntity">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="DetailMealCode" nillable="true" type="tns:DetailMeal" />
+          <xs:element minOccurs="0" name="IngredientCode" nillable="true" type="tns:Ingredient" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="DetailIngredient" nillable="true" type="tns:DetailIngredient" />
+  <xs:complexType name="ArrayOfDetailMeal">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="DetailMeal" nillable="true" type="tns:DetailMeal" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfDetailMeal" nillable="true" type="tns:ArrayOfDetailMeal" />
+  <xs:complexType name="ArrayOfDetailProduct">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="DetailProduct" nillable="true" type="tns:DetailProduct" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfDetailProduct" nillable="true" type="tns:ArrayOfDetailProduct" />
+  <xs:complexType name="DetailProduct">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:BaseEntity">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="Amount" type="xs:int" />
+          <xs:element minOccurs="0" name="OrderCode" nillable="true" type="tns:MyOrders" />
+          <xs:element minOccurs="0" name="ProductCode" nillable="true" type="tns:Product" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="DetailProduct" nillable="true" type="tns:DetailProduct" />
+  <xs:complexType name="ArrayOfDetailTypeIng">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="DetailTypeIng" nillable="true" type="tns:DetailTypeIng" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfDetailTypeIng" nillable="true" type="tns:ArrayOfDetailTypeIng" />
+  <xs:complexType name="DetailTypeIng">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:BaseEntity">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="AmountToChoice" type="xs:int" />
+          <xs:element minOccurs="0" name="MealCode" nillable="true" type="tns:Meal" />
+          <xs:element minOccurs="0" name="NeedThis" type="xs:boolean" />
+          <xs:element minOccurs="0" name="TypeIngCode" nillable="true" type="tns:TypeIngredient" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="DetailTypeIng" nillable="true" type="tns:DetailTypeIng" />
+  <xs:complexType name="ArrayOfTypeIngredient">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="TypeIngredient" nillable="true" type="tns:TypeIngredient" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfTypeIngredient" nillable="true" type="tns:ArrayOfTypeIngredient" />
+</xs:schema>

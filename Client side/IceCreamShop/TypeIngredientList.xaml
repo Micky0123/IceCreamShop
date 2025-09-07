@@ -1,0 +1,54 @@
+﻿<Page x:Class="IceCreamShop.TypeIngredientList"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:IceCreamShop"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800" Background="{x:Null}" Loaded="Page_Loaded"
+      Title="TypeIngredientList">
+    <ScrollViewer>
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="30"/>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="30"/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="30"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel FlowDirection="RightToLeft"  Grid.Column="2" Grid.Row="1">
+            <Expander Header="חיפוש וסינון">
+                <StackPanel Orientation="Horizontal" Background="White">
+                    <TextBox x:Name="txtSearch"  TextChanged="txtSearch_TextChanged" Width="150"/>
+                    <TextBlock Text="חפש"/>
+                </StackPanel>
+            </Expander>
+                <CheckBox x:Name="check" Content="הצגת הרכיבים פעילים" Checked="check_Checked" Unchecked="check_Unchecked" />
+                <ListView x:Name="LVSTypeIng" FlowDirection="RightToLeft" SelectionChanged="LVSTypeIng_SelectionChanged" MouseDoubleClick="LVSTypeIng_MouseDoubleClick" >
+                <ListView.View>
+                    <GridView >
+                        <GridViewColumn Header="קוד סוג רכיב" DisplayMemberBinding="{Binding TypeIngCode}"/>
+                        <GridViewColumn Header="שם סוג רכיב" DisplayMemberBinding="{Binding TypeIngName}"/>
+                            <GridViewColumn Header="פעיל" DisplayMemberBinding="{Binding Active}"/>
+
+                            <!--<GridViewColumn Header="במות לבחירה" DisplayMemberBinding="{Binding AmountToChoice}"/>-->
+                    </GridView>
+                </ListView.View>
+            </ListView>
+            <TextBlock x:Name="txtmessenge" Foreground="Red" HorizontalAlignment="Center" Width="120" Margin="10,0,90,0"/>
+            <TextBlock Text=" " />
+            <Frame x:Name="myFrame"  />
+            <TextBlock Text=" " />
+            <WrapPanel>
+                <Button Content="הוספת סוג רכיב" Click="Button_Click"  Width="100" Height="40"  />
+                <TextBlock Text=" " />
+                    <Button Content="לא פעיל" Name="active" Click="active_Click" Width="80" Height="40" />
+                </WrapPanel>
+        </StackPanel>
+    </Grid>
+    </ScrollViewer>
+</Page>

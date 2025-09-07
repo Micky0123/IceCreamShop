@@ -1,0 +1,1370 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:wsam="http://www.w3.org/2007/05/addressing/metadata" xmlns:wsx="http://schemas.xmlsoap.org/ws/2004/09/mex" xmlns:wsap="http://schemas.xmlsoap.org/ws/2004/08/addressing/policy" xmlns:msc="http://schemas.microsoft.com/ws/2005/12/wsdl/contract" xmlns:wsp="http://schemas.xmlsoap.org/ws/2004/09/policy" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:tns="http://tempuri.org/" xmlns:wsa10="http://www.w3.org/2005/08/addressing" xmlns:wsaw="http://www.w3.org/2006/05/addressing/wsdl" xmlns:wsa="http://schemas.xmlsoap.org/ws/2004/08/addressing" name="Service1" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://tempuri.org/Imports">
+      <xsd:import schemaLocation="http://localhost:8733/Design_Time_Addresses/Server/Service1/?xsd=xsd0" namespace="http://tempuri.org/" />
+      <xsd:import schemaLocation="http://localhost:8733/Design_Time_Addresses/Server/Service1/?xsd=xsd1" namespace="http://schemas.microsoft.com/2003/10/Serialization/" />
+      <xsd:import schemaLocation="http://localhost:8733/Design_Time_Addresses/Server/Service1/?xsd=xsd2" namespace="http://schemas.datacontract.org/2004/07/Model" />
+      <xsd:import schemaLocation="http://localhost:8733/Design_Time_Addresses/Server/Service1/?xsd=xsd3" namespace="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+    </xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="IService1_SaveImage_InputMessage">
+    <wsdl:part name="parameters" element="tns:SaveImage" />
+  </wsdl:message>
+  <wsdl:message name="IService1_SaveImage_OutputMessage">
+    <wsdl:part name="parameters" element="tns:SaveImageResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetOrderByCodeCustomer_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetOrderByCodeCustomer" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetOrderByCodeCustomer_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetOrderByCodeCustomerResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetOrderByCodeCustomer1_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetOrderByCodeCustomer1" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetOrderByCodeCustomer1_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetOrderByCodeCustomer1Response" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetOrderByNameAndTime_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetOrderByNameAndTime" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetOrderByNameAndTime_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetOrderByNameAndTimeResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetMealByOrder_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetMealByOrder" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetMealByOrder_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetMealByOrderResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetLastCode_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetLastCode" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetLastCode_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetLastCodeResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_upDi_InputMessage">
+    <wsdl:part name="parameters" element="tns:upDi" />
+  </wsdl:message>
+  <wsdl:message name="IService1_upDi_OutputMessage">
+    <wsdl:part name="parameters" element="tns:upDiResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetAllProducts_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllProducts" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetAllProducts_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllProductsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetAvilableProducts_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetAvilableProducts" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetAvilableProducts_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetAvilableProductsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetAllCustomers_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllCustomers" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetAllCustomers_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllCustomersResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetAllMeals_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllMeals" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetAllMeals_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllMealsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetAvilableMeals_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetAvilableMeals" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetAvilableMeals_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetAvilableMealsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetAllOrder_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllOrder" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetAllOrder_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllOrderResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetAllIngredients_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllIngredients" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetAllIngredients_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllIngredientsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetAllDetailIngredients_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllDetailIngredients" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetAllDetailIngredients_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllDetailIngredientsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetDetailIngredients_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetDetailIngredients" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetDetailIngredients_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetDetailIngredientsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetAllDetailMeals_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllDetailMeals" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetAllDetailMeals_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllDetailMealsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetAllDetailProduct_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllDetailProduct" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetAllDetailProduct_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllDetailProductResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetAllDetailTypeIngs_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllDetailTypeIngs" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetAllDetailTypeIngs_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllDetailTypeIngsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetAllTypeIngredients_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllTypeIngredients" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetAllTypeIngredients_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllTypeIngredientsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetTypeIngredientByMeal_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetTypeIngredientByMeal" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetTypeIngredientByMeal_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetTypeIngredientByMealResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetDetailTypeIngs1_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetDetailTypeIngs1" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetDetailTypeIngs1_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetDetailTypeIngs1Response" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetMeal_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetMeal" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetMeal_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetMealResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetTypeIngs_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetTypeIngs" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetTypeIngs_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetTypeIngsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetDetailTypeIngs_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetDetailTypeIngs" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetDetailTypeIngs_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetDetailTypeIngsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetPriceToMeal_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetPriceToMeal" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetPriceToMeal_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetPriceToMealResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetCustomersByOrder_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetCustomersByOrder" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetCustomersByOrder_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetCustomersByOrderResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetAmountOfDetailTypeIngs_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetAmountOfDetailTypeIngs" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetAmountOfDetailTypeIngs_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetAmountOfDetailTypeIngsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetIngOfTypeIng_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetIngOfTypeIng" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetIngOfTypeIng_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetIngOfTypeIngResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetCustomerById_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetCustomerById" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetCustomerById_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetCustomerByIdResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetTypeIngredients_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetTypeIngredients" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetTypeIngredients_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetTypeIngredientsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_TypeIngToMeal_InputMessage">
+    <wsdl:part name="parameters" element="tns:TypeIngToMeal" />
+  </wsdl:message>
+  <wsdl:message name="IService1_TypeIngToMeal_OutputMessage">
+    <wsdl:part name="parameters" element="tns:TypeIngToMealResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetActivProducts_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetActivProducts" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetActivProducts_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetActivProductsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetActivMeals_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetActivMeals" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetActivMeals_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetActivMealsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetActivIngredients_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetActivIngredients" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetActivIngredients_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetActivIngredientsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetActivTypeIngs_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetActivTypeIngs" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetActivTypeIngs_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetActivTypeIngsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_AddCustomer_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddCustomer" />
+  </wsdl:message>
+  <wsdl:message name="IService1_AddCustomer_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddCustomerResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_AddProduct_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddProduct" />
+  </wsdl:message>
+  <wsdl:message name="IService1_AddProduct_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddProductResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_AddMeal_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddMeal" />
+  </wsdl:message>
+  <wsdl:message name="IService1_AddMeal_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddMealResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_AddMeal2_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddMeal2" />
+  </wsdl:message>
+  <wsdl:message name="IService1_AddMeal2_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddMeal2Response" />
+  </wsdl:message>
+  <wsdl:message name="IService1_AddIngredient_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddIngredient" />
+  </wsdl:message>
+  <wsdl:message name="IService1_AddIngredient_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddIngredientResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_AddDetailIngredient_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddDetailIngredient" />
+  </wsdl:message>
+  <wsdl:message name="IService1_AddDetailIngredient_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddDetailIngredientResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_AddDetailMeal_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddDetailMeal" />
+  </wsdl:message>
+  <wsdl:message name="IService1_AddDetailMeal_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddDetailMealResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_AddDetailProduct_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddDetailProduct" />
+  </wsdl:message>
+  <wsdl:message name="IService1_AddDetailProduct_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddDetailProductResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_AddOrder_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddOrder" />
+  </wsdl:message>
+  <wsdl:message name="IService1_AddOrder_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddOrderResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_AddMeal3_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddMeal3" />
+  </wsdl:message>
+  <wsdl:message name="IService1_AddMeal3_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddMeal3Response" />
+  </wsdl:message>
+  <wsdl:message name="IService1_AddTypeIngredient_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddTypeIngredient" />
+  </wsdl:message>
+  <wsdl:message name="IService1_AddTypeIngredient_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddTypeIngredientResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_UpdateCustomers_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateCustomers" />
+  </wsdl:message>
+  <wsdl:message name="IService1_UpdateCustomers_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateCustomersResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_UpdateIngredients_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateIngredients" />
+  </wsdl:message>
+  <wsdl:message name="IService1_UpdateIngredients_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateIngredientsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_Updatems_InputMessage">
+    <wsdl:part name="parameters" element="tns:Updatems" />
+  </wsdl:message>
+  <wsdl:message name="IService1_Updatems_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpdatemsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_UpdateMeals_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateMeals" />
+  </wsdl:message>
+  <wsdl:message name="IService1_UpdateMeals_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateMealsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_UpdateMeals2_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateMeals2" />
+  </wsdl:message>
+  <wsdl:message name="IService1_UpdateMeals2_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateMeals2Response" />
+  </wsdl:message>
+  <wsdl:message name="IService1_UpdateMeals3_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateMeals3" />
+  </wsdl:message>
+  <wsdl:message name="IService1_UpdateMeals3_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateMeals3Response" />
+  </wsdl:message>
+  <wsdl:message name="IService1_UpdateTypeIng_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateTypeIng" />
+  </wsdl:message>
+  <wsdl:message name="IService1_UpdateTypeIng_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateTypeIngResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_UpdateProducts_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateProducts" />
+  </wsdl:message>
+  <wsdl:message name="IService1_UpdateProducts_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateProductsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_UpdateUnitsInStockInMeal_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateUnitsInStockInMeal" />
+  </wsdl:message>
+  <wsdl:message name="IService1_UpdateUnitsInStockInMeal_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateUnitsInStockInMealResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_DeleteProduct_InputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteProduct" />
+  </wsdl:message>
+  <wsdl:message name="IService1_DeleteProduct_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteProductResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_DeleteDProduct_InputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteDProduct" />
+  </wsdl:message>
+  <wsdl:message name="IService1_DeleteDProduct_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteDProductResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_DeleteDMeal_InputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteDMeal" />
+  </wsdl:message>
+  <wsdl:message name="IService1_DeleteDMeal_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteDMealResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_DeleteOrder_InputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteOrder" />
+  </wsdl:message>
+  <wsdl:message name="IService1_DeleteOrder_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteOrderResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_DeleteCustomer_InputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteCustomer" />
+  </wsdl:message>
+  <wsdl:message name="IService1_DeleteCustomer_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteCustomerResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_DeleteMeal_InputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteMeal" />
+  </wsdl:message>
+  <wsdl:message name="IService1_DeleteMeal_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteMealResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_DeleteIngredient_InputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteIngredient" />
+  </wsdl:message>
+  <wsdl:message name="IService1_DeleteIngredient_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteIngredientResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_DeleteTypeIngredient_InputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteTypeIngredient" />
+  </wsdl:message>
+  <wsdl:message name="IService1_DeleteTypeIngredient_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteTypeIngredientResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_DetailTypeIngToMeal_InputMessage">
+    <wsdl:part name="parameters" element="tns:DetailTypeIngToMeal" />
+  </wsdl:message>
+  <wsdl:message name="IService1_DetailTypeIngToMeal_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DetailTypeIngToMealResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_DetailMealToOrder_InputMessage">
+    <wsdl:part name="parameters" element="tns:DetailMealToOrder" />
+  </wsdl:message>
+  <wsdl:message name="IService1_DetailMealToOrder_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DetailMealToOrderResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_DetailProductToOrder_InputMessage">
+    <wsdl:part name="parameters" element="tns:DetailProductToOrder" />
+  </wsdl:message>
+  <wsdl:message name="IService1_DetailProductToOrder_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DetailProductToOrderResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_DetailTypeIngToTypeIng_InputMessage">
+    <wsdl:part name="parameters" element="tns:DetailTypeIngToTypeIng" />
+  </wsdl:message>
+  <wsdl:message name="IService1_DetailTypeIngToTypeIng_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DetailTypeIngToTypeIngResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_DetailMealToTypeOrder_InputMessage">
+    <wsdl:part name="parameters" element="tns:DetailMealToTypeOrder" />
+  </wsdl:message>
+  <wsdl:message name="IService1_DetailMealToTypeOrder_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DetailMealToTypeOrderResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_IsFoundCustomer_InputMessage">
+    <wsdl:part name="parameters" element="tns:IsFoundCustomer" />
+  </wsdl:message>
+  <wsdl:message name="IService1_IsFoundCustomer_OutputMessage">
+    <wsdl:part name="parameters" element="tns:IsFoundCustomerResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetImage_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetImage" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetImage_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetImageResponse" />
+  </wsdl:message>
+  <wsdl:portType name="IService1">
+    <wsdl:operation name="SaveImage">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/SaveImage" message="tns:IService1_SaveImage_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/SaveImageResponse" message="tns:IService1_SaveImage_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetOrderByCodeCustomer">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/GetOrderByCodeCustomer" message="tns:IService1_GetOrderByCodeCustomer_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/GetOrderByCodeCustomerResponse" message="tns:IService1_GetOrderByCodeCustomer_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetOrderByCodeCustomer1">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/GetOrderByCodeCustomer1" message="tns:IService1_GetOrderByCodeCustomer1_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/GetOrderByCodeCustomer1Response" message="tns:IService1_GetOrderByCodeCustomer1_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetOrderByNameAndTime">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/GetOrderByNameAndTime" message="tns:IService1_GetOrderByNameAndTime_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/GetOrderByNameAndTimeResponse" message="tns:IService1_GetOrderByNameAndTime_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetMealByOrder">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/GetMealByOrder" message="tns:IService1_GetMealByOrder_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/GetMealByOrderResponse" message="tns:IService1_GetMealByOrder_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLastCode">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/GetLastCode" message="tns:IService1_GetLastCode_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/GetLastCodeResponse" message="tns:IService1_GetLastCode_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="upDi">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/upDi" message="tns:IService1_upDi_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/upDiResponse" message="tns:IService1_upDi_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAllProducts">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/GetAllProducts" message="tns:IService1_GetAllProducts_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/GetAllProductsResponse" message="tns:IService1_GetAllProducts_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAvilableProducts">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/GetAvilableProducts" message="tns:IService1_GetAvilableProducts_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/GetAvilableProductsResponse" message="tns:IService1_GetAvilableProducts_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAllCustomers">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/GetAllCustomers" message="tns:IService1_GetAllCustomers_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/GetAllCustomersResponse" message="tns:IService1_GetAllCustomers_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAllMeals">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/GetAllMeals" message="tns:IService1_GetAllMeals_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/GetAllMealsResponse" message="tns:IService1_GetAllMeals_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAvilableMeals">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/GetAvilableMeals" message="tns:IService1_GetAvilableMeals_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/GetAvilableMealsResponse" message="tns:IService1_GetAvilableMeals_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAllOrder">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/GetAllOrder" message="tns:IService1_GetAllOrder_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/GetAllOrderResponse" message="tns:IService1_GetAllOrder_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAllIngredients">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/GetAllIngredients" message="tns:IService1_GetAllIngredients_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/GetAllIngredientsResponse" message="tns:IService1_GetAllIngredients_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAllDetailIngredients">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/GetAllDetailIngredients" message="tns:IService1_GetAllDetailIngredients_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/GetAllDetailIngredientsResponse" message="tns:IService1_GetAllDetailIngredients_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetDetailIngredients">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/GetDetailIngredients" message="tns:IService1_GetDetailIngredients_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/GetDetailIngredientsResponse" message="tns:IService1_GetDetailIngredients_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAllDetailMeals">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/GetAllDetailMeals" message="tns:IService1_GetAllDetailMeals_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/GetAllDetailMealsResponse" message="tns:IService1_GetAllDetailMeals_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAllDetailProduct">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/GetAllDetailProduct" message="tns:IService1_GetAllDetailProduct_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/GetAllDetailProductResponse" message="tns:IService1_GetAllDetailProduct_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAllDetailTypeIngs">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/GetAllDetailTypeIngs" message="tns:IService1_GetAllDetailTypeIngs_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/GetAllDetailTypeIngsResponse" message="tns:IService1_GetAllDetailTypeIngs_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAllTypeIngredients">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/GetAllTypeIngredients" message="tns:IService1_GetAllTypeIngredients_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/GetAllTypeIngredientsResponse" message="tns:IService1_GetAllTypeIngredients_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetTypeIngredientByMeal">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/GetTypeIngredientByMeal" message="tns:IService1_GetTypeIngredientByMeal_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/GetTypeIngredientByMealResponse" message="tns:IService1_GetTypeIngredientByMeal_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetDetailTypeIngs1">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/GetDetailTypeIngs1" message="tns:IService1_GetDetailTypeIngs1_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/GetDetailTypeIngs1Response" message="tns:IService1_GetDetailTypeIngs1_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetMeal">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/GetMeal" message="tns:IService1_GetMeal_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/GetMealResponse" message="tns:IService1_GetMeal_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetTypeIngs">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/GetTypeIngs" message="tns:IService1_GetTypeIngs_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/GetTypeIngsResponse" message="tns:IService1_GetTypeIngs_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetDetailTypeIngs">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/GetDetailTypeIngs" message="tns:IService1_GetDetailTypeIngs_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/GetDetailTypeIngsResponse" message="tns:IService1_GetDetailTypeIngs_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetPriceToMeal">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/GetPriceToMeal" message="tns:IService1_GetPriceToMeal_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/GetPriceToMealResponse" message="tns:IService1_GetPriceToMeal_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetCustomersByOrder">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/GetCustomersByOrder" message="tns:IService1_GetCustomersByOrder_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/GetCustomersByOrderResponse" message="tns:IService1_GetCustomersByOrder_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAmountOfDetailTypeIngs">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/GetAmountOfDetailTypeIngs" message="tns:IService1_GetAmountOfDetailTypeIngs_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/GetAmountOfDetailTypeIngsResponse" message="tns:IService1_GetAmountOfDetailTypeIngs_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetIngOfTypeIng">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/GetIngOfTypeIng" message="tns:IService1_GetIngOfTypeIng_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/GetIngOfTypeIngResponse" message="tns:IService1_GetIngOfTypeIng_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetCustomerById">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/GetCustomerById" message="tns:IService1_GetCustomerById_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/GetCustomerByIdResponse" message="tns:IService1_GetCustomerById_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetTypeIngredients">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/GetTypeIngredients" message="tns:IService1_GetTypeIngredients_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/GetTypeIngredientsResponse" message="tns:IService1_GetTypeIngredients_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="TypeIngToMeal">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/TypeIngToMeal" message="tns:IService1_TypeIngToMeal_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/TypeIngToMealResponse" message="tns:IService1_TypeIngToMeal_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetActivProducts">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/GetActivProducts" message="tns:IService1_GetActivProducts_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/GetActivProductsResponse" message="tns:IService1_GetActivProducts_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetActivMeals">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/GetActivMeals" message="tns:IService1_GetActivMeals_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/GetActivMealsResponse" message="tns:IService1_GetActivMeals_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetActivIngredients">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/GetActivIngredients" message="tns:IService1_GetActivIngredients_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/GetActivIngredientsResponse" message="tns:IService1_GetActivIngredients_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetActivTypeIngs">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/GetActivTypeIngs" message="tns:IService1_GetActivTypeIngs_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/GetActivTypeIngsResponse" message="tns:IService1_GetActivTypeIngs_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddCustomer">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/AddCustomer" message="tns:IService1_AddCustomer_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/AddCustomerResponse" message="tns:IService1_AddCustomer_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddProduct">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/AddProduct" message="tns:IService1_AddProduct_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/AddProductResponse" message="tns:IService1_AddProduct_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddMeal">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/AddMeal" message="tns:IService1_AddMeal_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/AddMealResponse" message="tns:IService1_AddMeal_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddMeal2">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/AddMeal2" message="tns:IService1_AddMeal2_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/AddMeal2Response" message="tns:IService1_AddMeal2_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddIngredient">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/AddIngredient" message="tns:IService1_AddIngredient_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/AddIngredientResponse" message="tns:IService1_AddIngredient_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddDetailIngredient">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/AddDetailIngredient" message="tns:IService1_AddDetailIngredient_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/AddDetailIngredientResponse" message="tns:IService1_AddDetailIngredient_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddDetailMeal">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/AddDetailMeal" message="tns:IService1_AddDetailMeal_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/AddDetailMealResponse" message="tns:IService1_AddDetailMeal_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddDetailProduct">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/AddDetailProduct" message="tns:IService1_AddDetailProduct_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/AddDetailProductResponse" message="tns:IService1_AddDetailProduct_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddOrder">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/AddOrder" message="tns:IService1_AddOrder_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/AddOrderResponse" message="tns:IService1_AddOrder_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddMeal3">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/AddMeal3" message="tns:IService1_AddMeal3_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/AddMeal3Response" message="tns:IService1_AddMeal3_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddTypeIngredient">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/AddTypeIngredient" message="tns:IService1_AddTypeIngredient_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/AddTypeIngredientResponse" message="tns:IService1_AddTypeIngredient_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdateCustomers">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/UpdateCustomers" message="tns:IService1_UpdateCustomers_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/UpdateCustomersResponse" message="tns:IService1_UpdateCustomers_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdateIngredients">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/UpdateIngredients" message="tns:IService1_UpdateIngredients_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/UpdateIngredientsResponse" message="tns:IService1_UpdateIngredients_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="Updatems">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/Updatems" message="tns:IService1_Updatems_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/UpdatemsResponse" message="tns:IService1_Updatems_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdateMeals">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/UpdateMeals" message="tns:IService1_UpdateMeals_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/UpdateMealsResponse" message="tns:IService1_UpdateMeals_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdateMeals2">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/UpdateMeals2" message="tns:IService1_UpdateMeals2_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/UpdateMeals2Response" message="tns:IService1_UpdateMeals2_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdateMeals3">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/UpdateMeals3" message="tns:IService1_UpdateMeals3_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/UpdateMeals3Response" message="tns:IService1_UpdateMeals3_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdateTypeIng">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/UpdateTypeIng" message="tns:IService1_UpdateTypeIng_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/UpdateTypeIngResponse" message="tns:IService1_UpdateTypeIng_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdateProducts">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/UpdateProducts" message="tns:IService1_UpdateProducts_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/UpdateProductsResponse" message="tns:IService1_UpdateProducts_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdateUnitsInStockInMeal">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/UpdateUnitsInStockInMeal" message="tns:IService1_UpdateUnitsInStockInMeal_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/UpdateUnitsInStockInMealResponse" message="tns:IService1_UpdateUnitsInStockInMeal_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DeleteProduct">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/DeleteProduct" message="tns:IService1_DeleteProduct_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/DeleteProductResponse" message="tns:IService1_DeleteProduct_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DeleteDProduct">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/DeleteDProduct" message="tns:IService1_DeleteDProduct_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/DeleteDProductResponse" message="tns:IService1_DeleteDProduct_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DeleteDMeal">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/DeleteDMeal" message="tns:IService1_DeleteDMeal_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/DeleteDMealResponse" message="tns:IService1_DeleteDMeal_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DeleteOrder">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/DeleteOrder" message="tns:IService1_DeleteOrder_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/DeleteOrderResponse" message="tns:IService1_DeleteOrder_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DeleteCustomer">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/DeleteCustomer" message="tns:IService1_DeleteCustomer_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/DeleteCustomerResponse" message="tns:IService1_DeleteCustomer_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DeleteMeal">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/DeleteMeal" message="tns:IService1_DeleteMeal_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/DeleteMealResponse" message="tns:IService1_DeleteMeal_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DeleteIngredient">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/DeleteIngredient" message="tns:IService1_DeleteIngredient_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/DeleteIngredientResponse" message="tns:IService1_DeleteIngredient_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DeleteTypeIngredient">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/DeleteTypeIngredient" message="tns:IService1_DeleteTypeIngredient_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/DeleteTypeIngredientResponse" message="tns:IService1_DeleteTypeIngredient_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DetailTypeIngToMeal">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/DetailTypeIngToMeal" message="tns:IService1_DetailTypeIngToMeal_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/DetailTypeIngToMealResponse" message="tns:IService1_DetailTypeIngToMeal_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DetailMealToOrder">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/DetailMealToOrder" message="tns:IService1_DetailMealToOrder_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/DetailMealToOrderResponse" message="tns:IService1_DetailMealToOrder_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DetailProductToOrder">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/DetailProductToOrder" message="tns:IService1_DetailProductToOrder_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/DetailProductToOrderResponse" message="tns:IService1_DetailProductToOrder_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DetailTypeIngToTypeIng">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/DetailTypeIngToTypeIng" message="tns:IService1_DetailTypeIngToTypeIng_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/DetailTypeIngToTypeIngResponse" message="tns:IService1_DetailTypeIngToTypeIng_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DetailMealToTypeOrder">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/DetailMealToTypeOrder" message="tns:IService1_DetailMealToTypeOrder_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/DetailMealToTypeOrderResponse" message="tns:IService1_DetailMealToTypeOrder_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="IsFoundCustomer">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/IsFoundCustomer" message="tns:IService1_IsFoundCustomer_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/IsFoundCustomerResponse" message="tns:IService1_IsFoundCustomer_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetImage">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/GetImage" message="tns:IService1_GetImage_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/GetImageResponse" message="tns:IService1_GetImage_OutputMessage" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="BasicHttpBinding_IService1" type="tns:IService1">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="SaveImage">
+      <soap:operation soapAction="http://tempuri.org/IService1/SaveImage" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetOrderByCodeCustomer">
+      <soap:operation soapAction="http://tempuri.org/IService1/GetOrderByCodeCustomer" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetOrderByCodeCustomer1">
+      <soap:operation soapAction="http://tempuri.org/IService1/GetOrderByCodeCustomer1" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetOrderByNameAndTime">
+      <soap:operation soapAction="http://tempuri.org/IService1/GetOrderByNameAndTime" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMealByOrder">
+      <soap:operation soapAction="http://tempuri.org/IService1/GetMealByOrder" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLastCode">
+      <soap:operation soapAction="http://tempuri.org/IService1/GetLastCode" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="upDi">
+      <soap:operation soapAction="http://tempuri.org/IService1/upDi" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllProducts">
+      <soap:operation soapAction="http://tempuri.org/IService1/GetAllProducts" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAvilableProducts">
+      <soap:operation soapAction="http://tempuri.org/IService1/GetAvilableProducts" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllCustomers">
+      <soap:operation soapAction="http://tempuri.org/IService1/GetAllCustomers" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllMeals">
+      <soap:operation soapAction="http://tempuri.org/IService1/GetAllMeals" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAvilableMeals">
+      <soap:operation soapAction="http://tempuri.org/IService1/GetAvilableMeals" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllOrder">
+      <soap:operation soapAction="http://tempuri.org/IService1/GetAllOrder" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllIngredients">
+      <soap:operation soapAction="http://tempuri.org/IService1/GetAllIngredients" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllDetailIngredients">
+      <soap:operation soapAction="http://tempuri.org/IService1/GetAllDetailIngredients" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetDetailIngredients">
+      <soap:operation soapAction="http://tempuri.org/IService1/GetDetailIngredients" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllDetailMeals">
+      <soap:operation soapAction="http://tempuri.org/IService1/GetAllDetailMeals" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllDetailProduct">
+      <soap:operation soapAction="http://tempuri.org/IService1/GetAllDetailProduct" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllDetailTypeIngs">
+      <soap:operation soapAction="http://tempuri.org/IService1/GetAllDetailTypeIngs" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllTypeIngredients">
+      <soap:operation soapAction="http://tempuri.org/IService1/GetAllTypeIngredients" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetTypeIngredientByMeal">
+      <soap:operation soapAction="http://tempuri.org/IService1/GetTypeIngredientByMeal" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetDetailTypeIngs1">
+      <soap:operation soapAction="http://tempuri.org/IService1/GetDetailTypeIngs1" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMeal">
+      <soap:operation soapAction="http://tempuri.org/IService1/GetMeal" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetTypeIngs">
+      <soap:operation soapAction="http://tempuri.org/IService1/GetTypeIngs" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetDetailTypeIngs">
+      <soap:operation soapAction="http://tempuri.org/IService1/GetDetailTypeIngs" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetPriceToMeal">
+      <soap:operation soapAction="http://tempuri.org/IService1/GetPriceToMeal" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetCustomersByOrder">
+      <soap:operation soapAction="http://tempuri.org/IService1/GetCustomersByOrder" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAmountOfDetailTypeIngs">
+      <soap:operation soapAction="http://tempuri.org/IService1/GetAmountOfDetailTypeIngs" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetIngOfTypeIng">
+      <soap:operation soapAction="http://tempuri.org/IService1/GetIngOfTypeIng" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetCustomerById">
+      <soap:operation soapAction="http://tempuri.org/IService1/GetCustomerById" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetTypeIngredients">
+      <soap:operation soapAction="http://tempuri.org/IService1/GetTypeIngredients" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="TypeIngToMeal">
+      <soap:operation soapAction="http://tempuri.org/IService1/TypeIngToMeal" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetActivProducts">
+      <soap:operation soapAction="http://tempuri.org/IService1/GetActivProducts" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetActivMeals">
+      <soap:operation soapAction="http://tempuri.org/IService1/GetActivMeals" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetActivIngredients">
+      <soap:operation soapAction="http://tempuri.org/IService1/GetActivIngredients" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetActivTypeIngs">
+      <soap:operation soapAction="http://tempuri.org/IService1/GetActivTypeIngs" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddCustomer">
+      <soap:operation soapAction="http://tempuri.org/IService1/AddCustomer" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddProduct">
+      <soap:operation soapAction="http://tempuri.org/IService1/AddProduct" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddMeal">
+      <soap:operation soapAction="http://tempuri.org/IService1/AddMeal" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddMeal2">
+      <soap:operation soapAction="http://tempuri.org/IService1/AddMeal2" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddIngredient">
+      <soap:operation soapAction="http://tempuri.org/IService1/AddIngredient" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddDetailIngredient">
+      <soap:operation soapAction="http://tempuri.org/IService1/AddDetailIngredient" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddDetailMeal">
+      <soap:operation soapAction="http://tempuri.org/IService1/AddDetailMeal" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddDetailProduct">
+      <soap:operation soapAction="http://tempuri.org/IService1/AddDetailProduct" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddOrder">
+      <soap:operation soapAction="http://tempuri.org/IService1/AddOrder" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddMeal3">
+      <soap:operation soapAction="http://tempuri.org/IService1/AddMeal3" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddTypeIngredient">
+      <soap:operation soapAction="http://tempuri.org/IService1/AddTypeIngredient" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateCustomers">
+      <soap:operation soapAction="http://tempuri.org/IService1/UpdateCustomers" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateIngredients">
+      <soap:operation soapAction="http://tempuri.org/IService1/UpdateIngredients" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Updatems">
+      <soap:operation soapAction="http://tempuri.org/IService1/Updatems" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateMeals">
+      <soap:operation soapAction="http://tempuri.org/IService1/UpdateMeals" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateMeals2">
+      <soap:operation soapAction="http://tempuri.org/IService1/UpdateMeals2" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateMeals3">
+      <soap:operation soapAction="http://tempuri.org/IService1/UpdateMeals3" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateTypeIng">
+      <soap:operation soapAction="http://tempuri.org/IService1/UpdateTypeIng" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateProducts">
+      <soap:operation soapAction="http://tempuri.org/IService1/UpdateProducts" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateUnitsInStockInMeal">
+      <soap:operation soapAction="http://tempuri.org/IService1/UpdateUnitsInStockInMeal" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteProduct">
+      <soap:operation soapAction="http://tempuri.org/IService1/DeleteProduct" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteDProduct">
+      <soap:operation soapAction="http://tempuri.org/IService1/DeleteDProduct" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteDMeal">
+      <soap:operation soapAction="http://tempuri.org/IService1/DeleteDMeal" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteOrder">
+      <soap:operation soapAction="http://tempuri.org/IService1/DeleteOrder" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteCustomer">
+      <soap:operation soapAction="http://tempuri.org/IService1/DeleteCustomer" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteMeal">
+      <soap:operation soapAction="http://tempuri.org/IService1/DeleteMeal" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteIngredient">
+      <soap:operation soapAction="http://tempuri.org/IService1/DeleteIngredient" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteTypeIngredient">
+      <soap:operation soapAction="http://tempuri.org/IService1/DeleteTypeIngredient" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DetailTypeIngToMeal">
+      <soap:operation soapAction="http://tempuri.org/IService1/DetailTypeIngToMeal" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DetailMealToOrder">
+      <soap:operation soapAction="http://tempuri.org/IService1/DetailMealToOrder" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DetailProductToOrder">
+      <soap:operation soapAction="http://tempuri.org/IService1/DetailProductToOrder" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DetailTypeIngToTypeIng">
+      <soap:operation soapAction="http://tempuri.org/IService1/DetailTypeIngToTypeIng" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DetailMealToTypeOrder">
+      <soap:operation soapAction="http://tempuri.org/IService1/DetailMealToTypeOrder" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="IsFoundCustomer">
+      <soap:operation soapAction="http://tempuri.org/IService1/IsFoundCustomer" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetImage">
+      <soap:operation soapAction="http://tempuri.org/IService1/GetImage" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="Service1">
+    <wsdl:port name="BasicHttpBinding_IService1" binding="tns:BasicHttpBinding_IService1">
+      <soap:address location="http://localhost:8733/Design_Time_Addresses/Server/Service1/" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

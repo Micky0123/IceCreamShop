@@ -1,0 +1,373 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3726FFD8-1892-4F74-8AC9-0E9DFBC17394}|Server\\Server.csproj|c:\\users\\user\\pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\server\\server\\service1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3726FFD8-1892-4F74-8AC9-0E9DFBC17394}|Server\\Server.csproj|solutionrelative:server\\service1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C492A69F-5C2F-4146-A8E5-656AD64697E0}|ViewModel\\ViewModel.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\viewmodel\\basedb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C492A69F-5C2F-4146-A8E5-656AD64697E0}|ViewModel\\ViewModel.csproj|solutionrelative:viewmodel\\basedb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C492A69F-5C2F-4146-A8E5-656AD64697E0}|ViewModel\\ViewModel.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\viewmodel\\detailmealdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C492A69F-5C2F-4146-A8E5-656AD64697E0}|ViewModel\\ViewModel.csproj|solutionrelative:viewmodel\\detailmealdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C492A69F-5C2F-4146-A8E5-656AD64697E0}|ViewModel\\ViewModel.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\viewmodel\\detailingredientdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C492A69F-5C2F-4146-A8E5-656AD64697E0}|ViewModel\\ViewModel.csproj|solutionrelative:viewmodel\\detailingredientdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{004F4361-750F-4DFE-95F5-C9777D373435}|Model\\Model.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\model\\detailingredient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{004F4361-750F-4DFE-95F5-C9777D373435}|Model\\Model.csproj|solutionrelative:model\\detailingredient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{004F4361-750F-4DFE-95F5-C9777D373435}|Model\\Model.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\model\\detailmeal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{004F4361-750F-4DFE-95F5-C9777D373435}|Model\\Model.csproj|solutionrelative:model\\detailmeal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{004F4361-750F-4DFE-95F5-C9777D373435}|Model\\Model.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\model\\ingredient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{004F4361-750F-4DFE-95F5-C9777D373435}|Model\\Model.csproj|solutionrelative:model\\ingredient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C492A69F-5C2F-4146-A8E5-656AD64697E0}|ViewModel\\ViewModel.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\viewmodel\\mealdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C492A69F-5C2F-4146-A8E5-656AD64697E0}|ViewModel\\ViewModel.csproj|solutionrelative:viewmodel\\mealdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{004F4361-750F-4DFE-95F5-C9777D373435}|Model\\Model.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\model\\meal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{004F4361-750F-4DFE-95F5-C9777D373435}|Model\\Model.csproj|solutionrelative:model\\meal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C492A69F-5C2F-4146-A8E5-656AD64697E0}|ViewModel\\ViewModel.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\viewmodel\\customersdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C492A69F-5C2F-4146-A8E5-656AD64697E0}|ViewModel\\ViewModel.csproj|solutionrelative:viewmodel\\customersdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{004F4361-750F-4DFE-95F5-C9777D373435}|Model\\Model.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\model\\typeingredient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{004F4361-750F-4DFE-95F5-C9777D373435}|Model\\Model.csproj|solutionrelative:model\\typeingredient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C492A69F-5C2F-4146-A8E5-656AD64697E0}|ViewModel\\ViewModel.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\viewmodel\\typeingredientdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C492A69F-5C2F-4146-A8E5-656AD64697E0}|ViewModel\\ViewModel.csproj|solutionrelative:viewmodel\\typeingredientdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C492A69F-5C2F-4146-A8E5-656AD64697E0}|ViewModel\\ViewModel.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\viewmodel\\sqlbuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C492A69F-5C2F-4146-A8E5-656AD64697E0}|ViewModel\\ViewModel.csproj|solutionrelative:viewmodel\\sqlbuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{004F4361-750F-4DFE-95F5-C9777D373435}|Model\\Model.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\model\\customers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{004F4361-750F-4DFE-95F5-C9777D373435}|Model\\Model.csproj|solutionrelative:model\\customers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{004F4361-750F-4DFE-95F5-C9777D373435}|Model\\Model.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\model\\detailproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{004F4361-750F-4DFE-95F5-C9777D373435}|Model\\Model.csproj|solutionrelative:model\\detailproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{004F4361-750F-4DFE-95F5-C9777D373435}|Model\\Model.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\model\\detailtypeing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{004F4361-750F-4DFE-95F5-C9777D373435}|Model\\Model.csproj|solutionrelative:model\\detailtypeing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3726FFD8-1892-4F74-8AC9-0E9DFBC17394}|Server\\Server.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\server\\iservice1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3726FFD8-1892-4F74-8AC9-0E9DFBC17394}|Server\\Server.csproj|solutionrelative:server\\iservice1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{004F4361-750F-4DFE-95F5-C9777D373435}|Model\\Model.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\model\\myorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{004F4361-750F-4DFE-95F5-C9777D373435}|Model\\Model.csproj|solutionrelative:model\\myorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{004F4361-750F-4DFE-95F5-C9777D373435}|Model\\Model.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\model\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{004F4361-750F-4DFE-95F5-C9777D373435}|Model\\Model.csproj|solutionrelative:model\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C492A69F-5C2F-4146-A8E5-656AD64697E0}|ViewModel\\ViewModel.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\viewmodel\\detailtypeingdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C492A69F-5C2F-4146-A8E5-656AD64697E0}|ViewModel\\ViewModel.csproj|solutionrelative:viewmodel\\detailtypeingdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3726FFD8-1892-4F74-8AC9-0E9DFBC17394}|Server\\Server.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\server\\global.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3726FFD8-1892-4F74-8AC9-0E9DFBC17394}|Server\\Server.csproj|solutionrelative:server\\global.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{004F4361-750F-4DFE-95F5-C9777D373435}|Model\\Model.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\model\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{004F4361-750F-4DFE-95F5-C9777D373435}|Model\\Model.csproj|solutionrelative:model\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 231,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Service1.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\Server\\Service1.cs",
+              "RelativeDocumentMoniker": "Server\\Service1.cs",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\Server\\Service1.cs",
+              "RelativeToolTip": "Server\\Service1.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAMAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-09T11:02:54.803Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CustomersDB.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\ViewModel\\CustomersDB.cs",
+              "RelativeDocumentMoniker": "ViewModel\\CustomersDB.cs",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\ViewModel\\CustomersDB.cs",
+              "RelativeToolTip": "ViewModel\\CustomersDB.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACYAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-09T11:02:54.898Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BaseDB.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\ViewModel\\BaseDB.cs",
+              "RelativeDocumentMoniker": "ViewModel\\BaseDB.cs",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\ViewModel\\BaseDB.cs",
+              "RelativeToolTip": "ViewModel\\BaseDB.cs",
+              "ViewState": "AQIAAFMAAAAAAAAAAAAhwGUAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-09T11:02:54.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Meal.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\Model\\Meal.cs",
+              "RelativeDocumentMoniker": "Model\\Meal.cs",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\Model\\Meal.cs",
+              "RelativeToolTip": "Model\\Meal.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-09T11:02:54.902Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MealDB.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\ViewModel\\MealDB.cs",
+              "RelativeDocumentMoniker": "ViewModel\\MealDB.cs",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\ViewModel\\MealDB.cs",
+              "RelativeToolTip": "ViewModel\\MealDB.cs",
+              "ViewState": "AQIAAEwAAAAAAAAAAAAuwGQAAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-09T11:02:54.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DetailIngredient.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\Model\\DetailIngredient.cs",
+              "RelativeDocumentMoniker": "Model\\DetailIngredient.cs",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\Model\\DetailIngredient.cs",
+              "RelativeToolTip": "Model\\DetailIngredient.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-09T11:02:54.905Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Ingredient.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\Model\\Ingredient.cs",
+              "RelativeDocumentMoniker": "Model\\Ingredient.cs",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\Model\\Ingredient.cs",
+              "RelativeToolTip": "Model\\Ingredient.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-09T11:02:54.906Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DetailMeal.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\Model\\DetailMeal.cs",
+              "RelativeDocumentMoniker": "Model\\DetailMeal.cs",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\Model\\DetailMeal.cs",
+              "RelativeToolTip": "Model\\DetailMeal.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-09T11:02:54.907Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DetailIngredientDB.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\ViewModel\\DetailIngredientDB.cs",
+              "RelativeDocumentMoniker": "ViewModel\\DetailIngredientDB.cs",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\ViewModel\\DetailIngredientDB.cs",
+              "RelativeToolTip": "ViewModel\\DetailIngredientDB.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAABMAAABmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-09T11:02:54.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DetailMealDB.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\ViewModel\\DetailMealDB.cs",
+              "RelativeDocumentMoniker": "ViewModel\\DetailMealDB.cs",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\ViewModel\\DetailMealDB.cs",
+              "RelativeToolTip": "ViewModel\\DetailMealDB.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAADgvxIAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-09T11:02:54.909Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TypeIngredientDB.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\ViewModel\\TypeIngredientDB.cs",
+              "RelativeDocumentMoniker": "ViewModel\\TypeIngredientDB.cs",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\ViewModel\\TypeIngredientDB.cs",
+              "RelativeToolTip": "ViewModel\\TypeIngredientDB.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAABAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-09T11:02:54.91Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TypeIngredient.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\Model\\TypeIngredient.cs",
+              "RelativeDocumentMoniker": "Model\\TypeIngredient.cs",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\Model\\TypeIngredient.cs",
+              "RelativeToolTip": "Model\\TypeIngredient.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-09T11:02:54.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IService1.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\Server\\IService1.cs",
+              "RelativeDocumentMoniker": "Server\\IService1.cs",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\Server\\IService1.cs",
+              "RelativeToolTip": "Server\\IService1.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxcAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-09T11:02:54.914Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SQLBuilder.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\ViewModel\\SQLBuilder.cs",
+              "RelativeDocumentMoniker": "ViewModel\\SQLBuilder.cs",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\ViewModel\\SQLBuilder.cs",
+              "RelativeToolTip": "ViewModel\\SQLBuilder.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAjwB8AAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-09T11:02:54.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "DetailTypeIngDB.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\ViewModel\\DetailTypeIngDB.cs",
+              "RelativeDocumentMoniker": "ViewModel\\DetailTypeIngDB.cs",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\ViewModel\\DetailTypeIngDB.cs",
+              "RelativeToolTip": "ViewModel\\DetailTypeIngDB.cs",
+              "ViewState": "AQIAACcAAAAAAAAAAADwvzIAAABAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-09T11:02:54.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\Model\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "Model\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\Model\\BaseEntity.cs",
+              "RelativeToolTip": "Model\\BaseEntity.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-09T11:02:54.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DetailProduct.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\Model\\DetailProduct.cs",
+              "RelativeDocumentMoniker": "Model\\DetailProduct.cs",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\Model\\DetailProduct.cs",
+              "RelativeToolTip": "Model\\DetailProduct.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-09T11:02:54.918Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Customers.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\Model\\Customers.cs",
+              "RelativeDocumentMoniker": "Model\\Customers.cs",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\Model\\Customers.cs",
+              "RelativeToolTip": "Model\\Customers.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAjwBkAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-09T11:02:54.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DetailTypeIng.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\Model\\DetailTypeIng.cs",
+              "RelativeDocumentMoniker": "Model\\DetailTypeIng.cs",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\Model\\DetailTypeIng.cs",
+              "RelativeToolTip": "Model\\DetailTypeIng.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-09T11:02:54.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Global.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\Server\\Global.cs",
+              "RelativeDocumentMoniker": "Server\\Global.cs",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\Server\\Global.cs",
+              "RelativeToolTip": "Server\\Global.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-09T11:02:54.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\Model\\Product.cs",
+              "RelativeDocumentMoniker": "Model\\Product.cs",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\Model\\Product.cs",
+              "RelativeToolTip": "Model\\Product.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-09T11:02:54.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MyOrders.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\Model\\MyOrders.cs",
+              "RelativeDocumentMoniker": "Model\\MyOrders.cs",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\Server\\Model\\MyOrders.cs",
+              "RelativeToolTip": "Model\\MyOrders.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-09T11:02:54.925Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

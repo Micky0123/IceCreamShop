@@ -1,0 +1,90 @@
+﻿<Page x:Class="IceCreamShop.AddMeal"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:IceCreamShop"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800" Background="{x:Null}"
+      Title="AddMeal" >
+
+    <ScrollViewer>
+        <Grid ShowGridLines="False">
+            <Grid.RowDefinitions>
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            <StackPanel  Grid.Column="1" Grid.ColumnSpan="2"   HorizontalAlignment="Center"  VerticalAlignment="Top">
+                <Label Content="הזן פרטי מנה" FontSize="26" />
+            <StackPanel Grid.Column="2">
+                <Label Content=":שם מנה"  FontSize="22"  FontFamily="AcadEref" HorizontalAlignment="Right"/>
+                <TextBox x:Name="MealName" TextAlignment="Right" FontSize="22" Height="45" Width="180" HorizontalAlignment="Right">
+                        <Binding Path="MealName" >
+                            <Binding.ValidationRules>
+                                <local:ValidationHebrow/>
+                            </Binding.ValidationRules>
+                        </Binding>
+                    </TextBox>
+                <Label Content=":טקסט" FontSize="22" HorizontalAlignment="Right" />
+                    <TextBox  x:Name="MyText"  TextAlignment="Right"  FontSize="22" Height="45" Width="180" HorizontalAlignment="Right">
+                        <Binding Path="MyText">
+                            <Binding.ValidationRules>
+                                <local:ValidationHebrow/>
+                            </Binding.ValidationRules>
+                        </Binding>
+                    </TextBox>
+                <Label Content=":מחיר" FontSize="22" HorizontalAlignment="Right"/>
+                    <TextBox x:Name="Price"  TextAlignment="Right"  FontSize="22" Height="45" Width="180" HorizontalAlignment="Right">
+                    <Binding Path="Price">
+
+                    </Binding>
+                </TextBox>
+                <Label Content=":הוספת תמונה" FontSize="22" HorizontalAlignment="Right"/>
+                <WrapPanel FlowDirection="RightToLeft" >
+                    <Button Content="להוספת תמונה" Click="Button_Click" Height="50" Width="120"/>
+                    <Image x:Name="image1" Height="50" Width="85">
+                        <Image.Source>
+                            <Binding Path="Picture2">
+                                <Binding.Converter>
+                                    <local:ImageConverter/>
+                                </Binding.Converter>
+                            </Binding>
+                        </Image.Source>
+                    </Image>
+                </WrapPanel>
+                <Label Content=":זמין" FontSize="22" HorizontalAlignment="Right"/>
+                <WrapPanel  HorizontalAlignment="Right" FlowDirection="RightToLeft" >
+                    <RadioButton Content="כן" Name="yes" IsChecked="{Binding Available}" FontSize="18" Checked="yes_Checked" Unchecked="yes_Unchecked"/>
+                    <TextBlock Text=" " Width="10"/>
+                    <RadioButton Content="לא" Name="no" HorizontalAlignment="Right" FontSize="18"/>
+                </WrapPanel>
+                <Label Content="  כמות זמינה"  FontSize="22" HorizontalAlignment="Right" Visibility="Collapsed" Name="sum"/>
+                <TextBox  x:Name="UnitsInStock" Visibility="Collapsed"   TextAlignment="Right">
+                    <Binding Path="UnitsInStock">
+
+                    </Binding>
+                </TextBox>
+                <TextBlock Text="קבע כמות במלאי" x:Name="txtmassege" Visibility="Collapsed" />
+                <Label Content="פעיל"  FontSize="22" HorizontalAlignment="Right"/>
+                <WrapPanel  FlowDirection="RightToLeft" HorizontalAlignment="Right">
+                    <RadioButton Content="לא" IsChecked="False" FontSize="18"/>
+                    <TextBlock Text=" " Width="10"/>
+                    <RadioButton Content="כן" IsChecked="{Binding Active}" FontSize="18" />
+                </WrapPanel>
+                <StackPanel  HorizontalAlignment="Right">
+                    <Label Content=" סוגי רכיבים למנה זו"  FontSize="22" HorizontalAlignment="Right"/>
+                    <StackPanel HorizontalAlignment="Right" x:Name="stctypeing" />
+                </StackPanel>
+                <TextBlock Foreground="Red" Name="message"  VerticalAlignment="Bottom" />
+                <Button   x:Name="save" Click="save_Click" Height="45" Width="120"  BorderBrush="Black" Foreground="Black" Background="#FFECD2D5"/>
+                <TextBlock Text=" " Width="10"/>
+            </StackPanel>
+            </StackPanel>
+        </Grid>
+    </ScrollViewer>
+
+</Page>

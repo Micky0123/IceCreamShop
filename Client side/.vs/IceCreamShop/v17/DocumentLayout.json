@@ -1,0 +1,1052 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|c:\\users\\user\\pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\showthisorder.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\showthisorder.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\customerdetail.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\customerdetail.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\window2.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\window2.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\addcustomer.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\addcustomer.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\global.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\global.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\ucproduct.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\ucproduct.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\customerenter.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\customerenter.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\customerenter.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\customerenter.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\ucthismeal.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\ucthismeal.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\ucthismeal.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\ucthismeal.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\customerdetail.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\customerdetail.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\ucingredient.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\ucingredient.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\uctypeing.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\uctypeing.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\uctypeing.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\uctypeing.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\password.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\password.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\showthisorder.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\showthisorder.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\orderlist.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\orderlist.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\pageok.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\pageok.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\pageok.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\pageok.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\password.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\password.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\addcustomer.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\addcustomer.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\ucshowmeal.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\ucshowmeal.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\ucmealbagtosee.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\ucmealbagtosee.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\pagemeal.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\pagemeal.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\pay.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\pay.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\pay.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\pay.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\ucmealbagtosee.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\ucmealbagtosee.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\ucmealbag.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\ucmealbag.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\ucmealbag.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\ucmealbag.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\pagemeal.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\pagemeal.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\ucingredient.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\ucingredient.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\typeingredientlist.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\typeingredientlist.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\typeingredientlist.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\typeingredientlist.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\usercontrol2.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\usercontrol2.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\usercontrol2.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\usercontrol2.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\addmeal.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\addmeal.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\addmeal.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\addmeal.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\addtypeingredient.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\addtypeingredient.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\addproduct.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\addproduct.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\addorder.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\addorder.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\ucproduct.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\ucproduct.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\myimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\myimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\ingredientlist.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\ingredientlist.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\productlist.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\productlist.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\addingredient.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\addingredient.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\window2.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\window2.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\amount.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\amount.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\ucmeal.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\ucmeal.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\productlist.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\productlist.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\updatepassword.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\updatepassword.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\tilist.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\tilist.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\tilist.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\tilist.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\meallist.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\meallist.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\meallist.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\meallist.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\manager.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\manager.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\manager.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\manager.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\detailorder.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\detailorder.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\detailorder.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\detailorder.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\obj\\Debug\\UpdatePassword.g.i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:IceCreamShop\\obj\\Debug\\UpdatePassword.g.i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\updatepassword.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\updatepassword.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\customerslist.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\customerslist.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\addingredient.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\addingredient.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\icecreamshop\\clientlist.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E52265F7-7EA9-48E7-866D-E54B3B873551}|IceCreamShop\\IceCreamShop.csproj|solutionrelative:icecreamshop\\clientlist.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|H:\\\u05DB\u05EA\u05D4 \u05D9\u05D1 \u05EA\u05DB\u05E0\u05D5\u05EA \u05EA\u05E9\u05E4\u05D2\\\u05D9\u05D1 2\\\u05DE\u05D9\u05DB\u05DC \u05E7\u05E8\u05E0\u05D9\\16.05\\IceCreamShop\\IceCreamShop\\UCProductSal.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|H:\\\u05DB\u05EA\u05D4 \u05D9\u05D1 \u05EA\u05DB\u05E0\u05D5\u05EA \u05EA\u05E9\u05E4\u05D2\\\u05D9\u05D1 2\\\u05DE\u05D9\u05DB\u05DC \u05E7\u05E8\u05E0\u05D9\\16.05\\IceCreamShop\\IceCreamShop\\UCProductSal.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CustomerDetail.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\CustomerDetail.xaml",
+              "RelativeDocumentMoniker": "IceCreamShop\\CustomerDetail.xaml",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\CustomerDetail.xaml",
+              "RelativeToolTip": "IceCreamShop\\CustomerDetail.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-08-09T11:03:09.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CustomerEnter.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\CustomerEnter.xaml",
+              "RelativeDocumentMoniker": "IceCreamShop\\CustomerEnter.xaml",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\CustomerEnter.xaml",
+              "RelativeToolTip": "IceCreamShop\\CustomerEnter.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-08-09T11:03:09.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CustomerEnter.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\CustomerEnter.xaml.cs",
+              "RelativeDocumentMoniker": "IceCreamShop\\CustomerEnter.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\CustomerEnter.xaml.cs",
+              "RelativeToolTip": "IceCreamShop\\CustomerEnter.xaml.cs",
+              "ViewState": "AQIAAB4AAAAAAAAAAAAjwDwAAAA2AAAA",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAH\u002BSURBVDhP7ZRPaNNQHMe/TdNma2NrW1jUFYZYN0YKHqZischAMCCjh94siEfp0buIeBZ2LYKXHvSWQ4toDkKC0F7EU93NQyEthkFnG9uuaf6YhIcusknBHTz4gR\u002B/x\u002B/7e1/ee8l7IRzhmbi3s0TTzc3zcYQpp3R3K9sk0sJQJPtscgmcSzJ4\u002BeErPvemj99\u002B6t0j0sKEcF96SsbgV\u002BOX\u002BQvxyvu9A9zaSOL2\u002BrK8Zn9R6vU66QBomkYul0OpVNJns9mLYrGoE8mHhhPaImNoI4Nboikcmjb29TkYOr6dZtPbPM\u002BTDmAwGGAymaDb7Q44jttvt9tSoVDQiOyu8AhvPqo7\u002BqHVfP5OReXGCgQ\u002BiRU2BMMwSAcgSZIfiUQC5XIZLMs\u002BSKVSYj6f/\u002B7pgTPs9CbofTPw6E4WQj6JTAyYz\u002BdE/YXjONB1HaIoQtO03el0\u002BpBIQcPrq6Ybbr64jLOMA8e2/MnHYds2RqMR3C2nG43GGVJGmGSfm1evrI8PtMqltSzoMOVPOo5MJuN/GC/6/T5UVVU6nY7saYEVyrKMVquF8Xh8oplnIgjCz/DMTdMk6m\u002BGlmX5Z3bSNhchYHga/Df8e/59Q5pkn2g0CoqioCgKGIYh1T8zHA4Ri7mXnhB4barV6jX3hjzxmryffBG8VycSibyu1WqvSOk0AX4A4Q67Z\u002BxJ14gAAAAASUVORK5CYII=",
+              "WhenOpened": "2024-08-09T11:03:09.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UCProduct.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\UCProduct.xaml.cs",
+              "RelativeDocumentMoniker": "IceCreamShop\\UCProduct.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\UCProduct.xaml.cs",
+              "RelativeToolTip": "IceCreamShop\\UCProduct.xaml.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAcwCIAAAA2AAAA",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAH\u002BSURBVDhP7ZRPaNNQHMe/TdNma2NrW1jUFYZYN0YKHqZischAMCCjh94siEfp0buIeBZ2LYKXHvSWQ4toDkKC0F7EU93NQyEthkFnG9uuaf6YhIcusknBHTz4gR\u002B/x\u002B/7e1/ee8l7IRzhmbi3s0TTzc3zcYQpp3R3K9sk0sJQJPtscgmcSzJ4\u002BeErPvemj99\u002B6t0j0sKEcF96SsbgV\u002BOX\u002BQvxyvu9A9zaSOL2\u002BrK8Zn9R6vU66QBomkYul0OpVNJns9mLYrGoE8mHhhPaImNoI4Nboikcmjb29TkYOr6dZtPbPM\u002BTDmAwGGAymaDb7Q44jttvt9tSoVDQiOyu8AhvPqo7\u002BqHVfP5OReXGCgQ\u002BiRU2BMMwSAcgSZIfiUQC5XIZLMs\u002BSKVSYj6f/\u002B7pgTPs9CbofTPw6E4WQj6JTAyYz\u002BdE/YXjONB1HaIoQtO03el0\u002BpBIQcPrq6Ybbr64jLOMA8e2/MnHYds2RqMR3C2nG43GGVJGmGSfm1evrI8PtMqltSzoMOVPOo5MJuN/GC/6/T5UVVU6nY7saYEVyrKMVquF8Xh8oplnIgjCz/DMTdMk6m\u002BGlmX5Z3bSNhchYHga/Df8e/59Q5pkn2g0CoqioCgKGIYh1T8zHA4Ri7mXnhB4barV6jX3hjzxmryffBG8VycSibyu1WqvSOk0AX4A4Q67Z\u002BxJ14gAAAAASUVORK5CYII=",
+              "WhenOpened": "2024-08-09T11:03:09.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ShowThisOrder.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\ShowThisOrder.xaml.cs",
+              "RelativeDocumentMoniker": "IceCreamShop\\ShowThisOrder.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\ShowThisOrder.xaml.cs",
+              "RelativeToolTip": "IceCreamShop\\ShowThisOrder.xaml.cs",
+              "ViewState": "AQIAAAEAAAAAAAAAAAAkwAQAAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-09T11:03:09.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Global.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\Global.cs",
+              "RelativeDocumentMoniker": "IceCreamShop\\Global.cs",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\Global.cs",
+              "RelativeToolTip": "IceCreamShop\\Global.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAQwCwAAAA8AAAA",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAALNSURBVDhP7VNdSFNhGH7POds8znNy080/BIXldAbJcEkXiaChXRRCCIGK6E1CV/lDeZHl8EowxYtAIgxC7CIvRIe48kLDC5Vz41EmbhpDS51uudOmubNztr7vuILqoiDoyufie3nP9/B8z/tz4Bz/DCoRYc23xlTdqUpXl6rZ6NUoa6g0sJabFrasrkzjmnJ9xZxgMKhnKhi9\u002B6JbI8wJkc7OTuN28fYF\u002BbIMh/OHIuaQ\u002BMAQT8RWJM9JGolTkSpOikkcQRKcilINJigggzyI72gVPRgOhw2RWGRGDWouQkVaExQg8MF7\u002BW7nprNxZXfFTFM0FGcWA5PEABKFiBRxtJS2NGGxoYWhG/Nb85neI68PifLWXGu559BDH50cuUmCHN18vNmrOFz8uHjFG/Ca4/E41JhrwiU5JU\u002BtOVZ7gaHAnsVkvU5NTY3G4rHVbDZbMDJGIAhC0Gq0fJGxKMomsdjWLpLZwloK6l7UTda/rI/bHXZfKBR6hXqVlrj6CYEvgcm\u002Bt31xU69p6iB8kB0QAp\u002BaR5tx3pOgnPVww78BGpUGdFrdMsuyTTqd7rNymwByTqKHMvxhP30sHqMPQA8vDGf4Qj5KlEVkkGByn\u002BQqJhRBSZZwANRwJf6K7wMYeD9QPs6PQzQWvTayOOJsGGswcDscyDH5Lh4U5iqC\u002Bfp8OJVOgd/ncfobUlJSBOTqYe2lWr7CVIEfXjUbzQ\u002B6KruEQmMhoIE4UF\u002BfYa5iqbqoGlz7LnAfuM1tb9p6cM5oGEAlwl5oz02S5BiivQsEAwa0CYUkkG7nPeekP\u002Bg3Tq9Ps6jmOc8jzzLWUtZm6cNS94xrphEttzlNmwaWDAskq5NxaSBKoqP9evstzPsbKIIYs\u002BuzHWh1OiZWJ2BH2AGKpMCUboI8fd5s/\u002B3\u002BpgTtj/jxp9BAP0fBRkqkDfXEhiZro\u002BKUTY7K988Y5/g/APgG2Ocp0eSbumcAAAAASUVORK5CYII=",
+              "WhenOpened": "2024-08-09T11:03:09.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AddCustomer.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\AddCustomer.xaml.cs",
+              "RelativeDocumentMoniker": "IceCreamShop\\AddCustomer.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\AddCustomer.xaml.cs",
+              "RelativeToolTip": "IceCreamShop\\AddCustomer.xaml.cs",
+              "ViewState": "AQIAADUAAAAAAAAAAAAQwEsAAAAgAAAA",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAH\u002BSURBVDhP7ZRPaNNQHMe/TdNma2NrW1jUFYZYN0YKHqZischAMCCjh94siEfp0buIeBZ2LYKXHvSWQ4toDkKC0F7EU93NQyEthkFnG9uuaf6YhIcusknBHTz4gR\u002B/x\u002B/7e1/ee8l7IRzhmbi3s0TTzc3zcYQpp3R3K9sk0sJQJPtscgmcSzJ4\u002BeErPvemj99\u002B6t0j0sKEcF96SsbgV\u002BOX\u002BQvxyvu9A9zaSOL2\u002BrK8Zn9R6vU66QBomkYul0OpVNJns9mLYrGoE8mHhhPaImNoI4Nboikcmjb29TkYOr6dZtPbPM\u002BTDmAwGGAymaDb7Q44jttvt9tSoVDQiOyu8AhvPqo7\u002BqHVfP5OReXGCgQ\u002BiRU2BMMwSAcgSZIfiUQC5XIZLMs\u002BSKVSYj6f/\u002B7pgTPs9CbofTPw6E4WQj6JTAyYz\u002BdE/YXjONB1HaIoQtO03el0\u002BpBIQcPrq6Ybbr64jLOMA8e2/MnHYds2RqMR3C2nG43GGVJGmGSfm1evrI8PtMqltSzoMOVPOo5MJuN/GC/6/T5UVVU6nY7saYEVyrKMVquF8Xh8oplnIgjCz/DMTdMk6m\u002BGlmX5Z3bSNhchYHga/Df8e/59Q5pkn2g0CoqioCgKGIYh1T8zHA4Ri7mXnhB4barV6jX3hjzxmryffBG8VycSibyu1WqvSOk0AX4A4Q67Z\u002BxJ14gAAAAASUVORK5CYII=",
+              "WhenOpened": "2024-08-09T11:03:09.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Window2.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\Window2.xaml",
+              "RelativeDocumentMoniker": "IceCreamShop\\Window2.xaml",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\Window2.xaml",
+              "RelativeToolTip": "IceCreamShop\\Window2.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-08-09T11:03:09.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CustomerDetail.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\CustomerDetail.xaml.cs",
+              "RelativeDocumentMoniker": "IceCreamShop\\CustomerDetail.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\CustomerDetail.xaml.cs",
+              "RelativeToolTip": "IceCreamShop\\CustomerDetail.xaml.cs",
+              "ViewState": "AQIAAGIAAAAAAAAAAAAMwF0AAAAUAAAA",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAH\u002BSURBVDhP7ZRPaNNQHMe/TdNma2NrW1jUFYZYN0YKHqZischAMCCjh94siEfp0buIeBZ2LYKXHvSWQ4toDkKC0F7EU93NQyEthkFnG9uuaf6YhIcusknBHTz4gR\u002B/x\u002B/7e1/ee8l7IRzhmbi3s0TTzc3zcYQpp3R3K9sk0sJQJPtscgmcSzJ4\u002BeErPvemj99\u002B6t0j0sKEcF96SsbgV\u002BOX\u002BQvxyvu9A9zaSOL2\u002BrK8Zn9R6vU66QBomkYul0OpVNJns9mLYrGoE8mHhhPaImNoI4Nboikcmjb29TkYOr6dZtPbPM\u002BTDmAwGGAymaDb7Q44jttvt9tSoVDQiOyu8AhvPqo7\u002BqHVfP5OReXGCgQ\u002BiRU2BMMwSAcgSZIfiUQC5XIZLMs\u002BSKVSYj6f/\u002B7pgTPs9CbofTPw6E4WQj6JTAyYz\u002BdE/YXjONB1HaIoQtO03el0\u002BpBIQcPrq6Ybbr64jLOMA8e2/MnHYds2RqMR3C2nG43GGVJGmGSfm1evrI8PtMqltSzoMOVPOo5MJuN/GC/6/T5UVVU6nY7saYEVyrKMVquF8Xh8oplnIgjCz/DMTdMk6m\u002BGlmX5Z3bSNhchYHga/Df8e/59Q5pkn2g0CoqioCgKGIYh1T8zHA4Ri7mXnhB4barV6jX3hjzxmryffBG8VycSibyu1WqvSOk0AX4A4Q67Z\u002BxJ14gAAAAASUVORK5CYII=",
+              "WhenOpened": "2024-08-09T11:03:09.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UCThisMeal.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\UCThisMeal.xaml",
+              "RelativeDocumentMoniker": "IceCreamShop\\UCThisMeal.xaml",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\UCThisMeal.xaml",
+              "RelativeToolTip": "IceCreamShop\\UCThisMeal.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-08-09T11:03:09.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UCIngredient.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\UCIngredient.xaml.cs",
+              "RelativeDocumentMoniker": "IceCreamShop\\UCIngredient.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\UCIngredient.xaml.cs",
+              "RelativeToolTip": "IceCreamShop\\UCIngredient.xaml.cs",
+              "ViewState": "AQIAABQAAAAAAAAAAAAwwCwAAAAXAAAA",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAH\u002BSURBVDhP7ZRPaNNQHMe/TdNma2NrW1jUFYZYN0YKHqZischAMCCjh94siEfp0buIeBZ2LYKXHvSWQ4toDkKC0F7EU93NQyEthkFnG9uuaf6YhIcusknBHTz4gR\u002B/x\u002B/7e1/ee8l7IRzhmbi3s0TTzc3zcYQpp3R3K9sk0sJQJPtscgmcSzJ4\u002BeErPvemj99\u002B6t0j0sKEcF96SsbgV\u002BOX\u002BQvxyvu9A9zaSOL2\u002BrK8Zn9R6vU66QBomkYul0OpVNJns9mLYrGoE8mHhhPaImNoI4Nboikcmjb29TkYOr6dZtPbPM\u002BTDmAwGGAymaDb7Q44jttvt9tSoVDQiOyu8AhvPqo7\u002BqHVfP5OReXGCgQ\u002BiRU2BMMwSAcgSZIfiUQC5XIZLMs\u002BSKVSYj6f/\u002B7pgTPs9CbofTPw6E4WQj6JTAyYz\u002BdE/YXjONB1HaIoQtO03el0\u002BpBIQcPrq6Ybbr64jLOMA8e2/MnHYds2RqMR3C2nG43GGVJGmGSfm1evrI8PtMqltSzoMOVPOo5MJuN/GC/6/T5UVVU6nY7saYEVyrKMVquF8Xh8oplnIgjCz/DMTdMk6m\u002BGlmX5Z3bSNhchYHga/Df8e/59Q5pkn2g0CoqioCgKGIYh1T8zHA4Ri7mXnhB4barV6jX3hjzxmryffBG8VycSibyu1WqvSOk0AX4A4Q67Z\u002BxJ14gAAAAASUVORK5CYII=",
+              "WhenOpened": "2024-08-09T11:03:09.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "AddTypeIngredient.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\AddTypeIngredient.xaml",
+              "RelativeDocumentMoniker": "IceCreamShop\\AddTypeIngredient.xaml",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\AddTypeIngredient.xaml",
+              "RelativeToolTip": "IceCreamShop\\AddTypeIngredient.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-08-09T11:03:09.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "AddIngredient.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\AddIngredient.xaml",
+              "RelativeDocumentMoniker": "IceCreamShop\\AddIngredient.xaml",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\AddIngredient.xaml",
+              "RelativeToolTip": "IceCreamShop\\AddIngredient.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-08-09T11:03:09.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "ProductList.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\ProductList.xaml",
+              "RelativeDocumentMoniker": "IceCreamShop\\ProductList.xaml",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\ProductList.xaml",
+              "RelativeToolTip": "IceCreamShop\\ProductList.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-08-09T11:03:09.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "IngredientList.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\IngredientList.xaml",
+              "RelativeDocumentMoniker": "IceCreamShop\\IngredientList.xaml",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\IngredientList.xaml",
+              "RelativeToolTip": "IceCreamShop\\IngredientList.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-08-09T11:03:09.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Window2.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\Window2.xaml.cs",
+              "RelativeDocumentMoniker": "IceCreamShop\\Window2.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\Window2.xaml.cs",
+              "RelativeToolTip": "IceCreamShop\\Window2.xaml.cs",
+              "ViewState": "AQIAABEAAAAAAAAAAAAAwCkAAAAJAAAA",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAH\u002BSURBVDhP7ZRPaNNQHMe/TdNma2NrW1jUFYZYN0YKHqZischAMCCjh94siEfp0buIeBZ2LYKXHvSWQ4toDkKC0F7EU93NQyEthkFnG9uuaf6YhIcusknBHTz4gR\u002B/x\u002B/7e1/ee8l7IRzhmbi3s0TTzc3zcYQpp3R3K9sk0sJQJPtscgmcSzJ4\u002BeErPvemj99\u002B6t0j0sKEcF96SsbgV\u002BOX\u002BQvxyvu9A9zaSOL2\u002BrK8Zn9R6vU66QBomkYul0OpVNJns9mLYrGoE8mHhhPaImNoI4Nboikcmjb29TkYOr6dZtPbPM\u002BTDmAwGGAymaDb7Q44jttvt9tSoVDQiOyu8AhvPqo7\u002BqHVfP5OReXGCgQ\u002BiRU2BMMwSAcgSZIfiUQC5XIZLMs\u002BSKVSYj6f/\u002B7pgTPs9CbofTPw6E4WQj6JTAyYz\u002BdE/YXjONB1HaIoQtO03el0\u002BpBIQcPrq6Ybbr64jLOMA8e2/MnHYds2RqMR3C2nG43GGVJGmGSfm1evrI8PtMqltSzoMOVPOo5MJuN/GC/6/T5UVVU6nY7saYEVyrKMVquF8Xh8oplnIgjCz/DMTdMk6m\u002BGlmX5Z3bSNhchYHga/Df8e/59Q5pkn2g0CoqioCgKGIYh1T8zHA4Ri7mXnhB4barV6jX3hjzxmryffBG8VycSibyu1WqvSOk0AX4A4Q67Z\u002BxJ14gAAAAASUVORK5CYII=",
+              "WhenOpened": "2024-08-09T11:03:09.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UCThisMeal.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\UCThisMeal.xaml.cs",
+              "RelativeDocumentMoniker": "IceCreamShop\\UCThisMeal.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\UCThisMeal.xaml.cs",
+              "RelativeToolTip": "IceCreamShop\\UCThisMeal.xaml.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAADgvyUAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-09T11:03:09.993Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "PageOK.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\PageOK.xaml.cs",
+              "RelativeDocumentMoniker": "IceCreamShop\\PageOK.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\PageOK.xaml.cs",
+              "RelativeToolTip": "IceCreamShop\\PageOK.xaml.cs",
+              "ViewState": "AQIAAAQAAAAAAAAAAAAgwBcAAAAVAAAA",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAH\u002BSURBVDhP7ZRPaNNQHMe/TdNma2NrW1jUFYZYN0YKHqZischAMCCjh94siEfp0buIeBZ2LYKXHvSWQ4toDkKC0F7EU93NQyEthkFnG9uuaf6YhIcusknBHTz4gR\u002B/x\u002B/7e1/ee8l7IRzhmbi3s0TTzc3zcYQpp3R3K9sk0sJQJPtscgmcSzJ4\u002BeErPvemj99\u002B6t0j0sKEcF96SsbgV\u002BOX\u002BQvxyvu9A9zaSOL2\u002BrK8Zn9R6vU66QBomkYul0OpVNJns9mLYrGoE8mHhhPaImNoI4Nboikcmjb29TkYOr6dZtPbPM\u002BTDmAwGGAymaDb7Q44jttvt9tSoVDQiOyu8AhvPqo7\u002BqHVfP5OReXGCgQ\u002BiRU2BMMwSAcgSZIfiUQC5XIZLMs\u002BSKVSYj6f/\u002B7pgTPs9CbofTPw6E4WQj6JTAyYz\u002BdE/YXjONB1HaIoQtO03el0\u002BpBIQcPrq6Ybbr64jLOMA8e2/MnHYds2RqMR3C2nG43GGVJGmGSfm1evrI8PtMqltSzoMOVPOo5MJuN/GC/6/T5UVVU6nY7saYEVyrKMVquF8Xh8oplnIgjCz/DMTdMk6m\u002BGlmX5Z3bSNhchYHga/Df8e/59Q5pkn2g0CoqioCgKGIYh1T8zHA4Ri7mXnhB4barV6jX3hjzxmryffBG8VycSibyu1WqvSOk0AX4A4Q67Z\u002BxJ14gAAAAASUVORK5CYII=",
+              "WhenOpened": "2024-08-09T11:03:09.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UCTypeIng.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\UCTypeIng.xaml.cs",
+              "RelativeDocumentMoniker": "IceCreamShop\\UCTypeIng.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\UCTypeIng.xaml.cs",
+              "RelativeToolTip": "IceCreamShop\\UCTypeIng.xaml.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAWwCsAAAA5AAAA",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAH\u002BSURBVDhP7ZRPaNNQHMe/TdNma2NrW1jUFYZYN0YKHqZischAMCCjh94siEfp0buIeBZ2LYKXHvSWQ4toDkKC0F7EU93NQyEthkFnG9uuaf6YhIcusknBHTz4gR\u002B/x\u002B/7e1/ee8l7IRzhmbi3s0TTzc3zcYQpp3R3K9sk0sJQJPtscgmcSzJ4\u002BeErPvemj99\u002B6t0j0sKEcF96SsbgV\u002BOX\u002BQvxyvu9A9zaSOL2\u002BrK8Zn9R6vU66QBomkYul0OpVNJns9mLYrGoE8mHhhPaImNoI4Nboikcmjb29TkYOr6dZtPbPM\u002BTDmAwGGAymaDb7Q44jttvt9tSoVDQiOyu8AhvPqo7\u002BqHVfP5OReXGCgQ\u002BiRU2BMMwSAcgSZIfiUQC5XIZLMs\u002BSKVSYj6f/\u002B7pgTPs9CbofTPw6E4WQj6JTAyYz\u002BdE/YXjONB1HaIoQtO03el0\u002BpBIQcPrq6Ybbr64jLOMA8e2/MnHYds2RqMR3C2nG43GGVJGmGSfm1evrI8PtMqltSzoMOVPOo5MJuN/GC/6/T5UVVU6nY7saYEVyrKMVquF8Xh8oplnIgjCz/DMTdMk6m\u002BGlmX5Z3bSNhchYHga/Df8e/59Q5pkn2g0CoqioCgKGIYh1T8zHA4Ri7mXnhB4barV6jX3hjzxmryffBG8VycSibyu1WqvSOk0AX4A4Q67Z\u002BxJ14gAAAAASUVORK5CYII=",
+              "WhenOpened": "2024-08-09T11:03:10.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UCTypeIng.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\UCTypeIng.xaml",
+              "RelativeDocumentMoniker": "IceCreamShop\\UCTypeIng.xaml",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\UCTypeIng.xaml",
+              "RelativeToolTip": "IceCreamShop\\UCTypeIng.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-08-09T11:03:10.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "AddMeal.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\AddMeal.xaml.cs",
+              "RelativeDocumentMoniker": "IceCreamShop\\AddMeal.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\AddMeal.xaml.cs",
+              "RelativeToolTip": "IceCreamShop\\AddMeal.xaml.cs",
+              "ViewState": "AQIAACYAAAAAAAAAAADwv0UAAAA8AAAA",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAH\u002BSURBVDhP7ZRPaNNQHMe/TdNma2NrW1jUFYZYN0YKHqZischAMCCjh94siEfp0buIeBZ2LYKXHvSWQ4toDkKC0F7EU93NQyEthkFnG9uuaf6YhIcusknBHTz4gR\u002B/x\u002B/7e1/ee8l7IRzhmbi3s0TTzc3zcYQpp3R3K9sk0sJQJPtscgmcSzJ4\u002BeErPvemj99\u002B6t0j0sKEcF96SsbgV\u002BOX\u002BQvxyvu9A9zaSOL2\u002BrK8Zn9R6vU66QBomkYul0OpVNJns9mLYrGoE8mHhhPaImNoI4Nboikcmjb29TkYOr6dZtPbPM\u002BTDmAwGGAymaDb7Q44jttvt9tSoVDQiOyu8AhvPqo7\u002BqHVfP5OReXGCgQ\u002BiRU2BMMwSAcgSZIfiUQC5XIZLMs\u002BSKVSYj6f/\u002B7pgTPs9CbofTPw6E4WQj6JTAyYz\u002BdE/YXjONB1HaIoQtO03el0\u002BpBIQcPrq6Ybbr64jLOMA8e2/MnHYds2RqMR3C2nG43GGVJGmGSfm1evrI8PtMqltSzoMOVPOo5MJuN/GC/6/T5UVVU6nY7saYEVyrKMVquF8Xh8oplnIgjCz/DMTdMk6m\u002BGlmX5Z3bSNhchYHga/Df8e/59Q5pkn2g0CoqioCgKGIYh1T8zHA4Ri7mXnhB4barV6jX3hjzxmryffBG8VycSibyu1WqvSOk0AX4A4Q67Z\u002BxJ14gAAAAASUVORK5CYII=",
+              "WhenOpened": "2024-08-09T11:03:10.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "AddMeal.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\AddMeal.xaml",
+              "RelativeDocumentMoniker": "IceCreamShop\\AddMeal.xaml",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\AddMeal.xaml",
+              "RelativeToolTip": "IceCreamShop\\AddMeal.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-08-09T11:03:10.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "TypeIngredientList.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\TypeIngredientList.xaml.cs",
+              "RelativeDocumentMoniker": "IceCreamShop\\TypeIngredientList.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\TypeIngredientList.xaml.cs",
+              "RelativeToolTip": "IceCreamShop\\TypeIngredientList.xaml.cs",
+              "ViewState": "AQIAAAcAAAAAAAAAAAAhwCYAAAAfAAAA",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAH\u002BSURBVDhP7ZRPaNNQHMe/TdNma2NrW1jUFYZYN0YKHqZischAMCCjh94siEfp0buIeBZ2LYKXHvSWQ4toDkKC0F7EU93NQyEthkFnG9uuaf6YhIcusknBHTz4gR\u002B/x\u002B/7e1/ee8l7IRzhmbi3s0TTzc3zcYQpp3R3K9sk0sJQJPtscgmcSzJ4\u002BeErPvemj99\u002B6t0j0sKEcF96SsbgV\u002BOX\u002BQvxyvu9A9zaSOL2\u002BrK8Zn9R6vU66QBomkYul0OpVNJns9mLYrGoE8mHhhPaImNoI4Nboikcmjb29TkYOr6dZtPbPM\u002BTDmAwGGAymaDb7Q44jttvt9tSoVDQiOyu8AhvPqo7\u002BqHVfP5OReXGCgQ\u002BiRU2BMMwSAcgSZIfiUQC5XIZLMs\u002BSKVSYj6f/\u002B7pgTPs9CbofTPw6E4WQj6JTAyYz\u002BdE/YXjONB1HaIoQtO03el0\u002BpBIQcPrq6Ybbr64jLOMA8e2/MnHYds2RqMR3C2nG43GGVJGmGSfm1evrI8PtMqltSzoMOVPOo5MJuN/GC/6/T5UVVU6nY7saYEVyrKMVquF8Xh8oplnIgjCz/DMTdMk6m\u002BGlmX5Z3bSNhchYHga/Df8e/59Q5pkn2g0CoqioCgKGIYh1T8zHA4Ri7mXnhB4barV6jX3hjzxmryffBG8VycSibyu1WqvSOk0AX4A4Q67Z\u002BxJ14gAAAAASUVORK5CYII=",
+              "WhenOpened": "2024-08-09T11:03:10.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "UCMealBag.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\UCMealBag.xaml",
+              "RelativeDocumentMoniker": "IceCreamShop\\UCMealBag.xaml",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\UCMealBag.xaml",
+              "RelativeToolTip": "IceCreamShop\\UCMealBag.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-08-09T11:03:10.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Pay.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\Pay.xaml",
+              "RelativeDocumentMoniker": "IceCreamShop\\Pay.xaml",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\Pay.xaml",
+              "RelativeToolTip": "IceCreamShop\\Pay.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-08-09T11:03:10.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "OrderList.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\OrderList.xaml.cs",
+              "RelativeDocumentMoniker": "IceCreamShop\\OrderList.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\OrderList.xaml.cs",
+              "RelativeToolTip": "IceCreamShop\\OrderList.xaml.cs",
+              "ViewState": "AQIAAF4AAAAAAAAAAAAAwHYAAAAqAAAA",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAH\u002BSURBVDhP7ZRPaNNQHMe/TdNma2NrW1jUFYZYN0YKHqZischAMCCjh94siEfp0buIeBZ2LYKXHvSWQ4toDkKC0F7EU93NQyEthkFnG9uuaf6YhIcusknBHTz4gR\u002B/x\u002B/7e1/ee8l7IRzhmbi3s0TTzc3zcYQpp3R3K9sk0sJQJPtscgmcSzJ4\u002BeErPvemj99\u002B6t0j0sKEcF96SsbgV\u002BOX\u002BQvxyvu9A9zaSOL2\u002BrK8Zn9R6vU66QBomkYul0OpVNJns9mLYrGoE8mHhhPaImNoI4Nboikcmjb29TkYOr6dZtPbPM\u002BTDmAwGGAymaDb7Q44jttvt9tSoVDQiOyu8AhvPqo7\u002BqHVfP5OReXGCgQ\u002BiRU2BMMwSAcgSZIfiUQC5XIZLMs\u002BSKVSYj6f/\u002B7pgTPs9CbofTPw6E4WQj6JTAyYz\u002BdE/YXjONB1HaIoQtO03el0\u002BpBIQcPrq6Ybbr64jLOMA8e2/MnHYds2RqMR3C2nG43GGVJGmGSfm1evrI8PtMqltSzoMOVPOo5MJuN/GC/6/T5UVVU6nY7saYEVyrKMVquF8Xh8oplnIgjCz/DMTdMk6m\u002BGlmX5Z3bSNhchYHga/Df8e/59Q5pkn2g0CoqioCgKGIYh1T8zHA4Ri7mXnhB4barV6jX3hjzxmryffBG8VycSibyu1WqvSOk0AX4A4Q67Z\u002BxJ14gAAAAASUVORK5CYII=",
+              "WhenOpened": "2024-08-09T11:03:10.025Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "manager.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\manager.xaml.cs",
+              "RelativeDocumentMoniker": "IceCreamShop\\manager.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\manager.xaml.cs",
+              "RelativeToolTip": "IceCreamShop\\manager.xaml.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAADwvxgAAAAgAAAA",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAH\u002BSURBVDhP7ZRPaNNQHMe/TdNma2NrW1jUFYZYN0YKHqZischAMCCjh94siEfp0buIeBZ2LYKXHvSWQ4toDkKC0F7EU93NQyEthkFnG9uuaf6YhIcusknBHTz4gR\u002B/x\u002B/7e1/ee8l7IRzhmbi3s0TTzc3zcYQpp3R3K9sk0sJQJPtscgmcSzJ4\u002BeErPvemj99\u002B6t0j0sKEcF96SsbgV\u002BOX\u002BQvxyvu9A9zaSOL2\u002BrK8Zn9R6vU66QBomkYul0OpVNJns9mLYrGoE8mHhhPaImNoI4Nboikcmjb29TkYOr6dZtPbPM\u002BTDmAwGGAymaDb7Q44jttvt9tSoVDQiOyu8AhvPqo7\u002BqHVfP5OReXGCgQ\u002BiRU2BMMwSAcgSZIfiUQC5XIZLMs\u002BSKVSYj6f/\u002B7pgTPs9CbofTPw6E4WQj6JTAyYz\u002BdE/YXjONB1HaIoQtO03el0\u002BpBIQcPrq6Ybbr64jLOMA8e2/MnHYds2RqMR3C2nG43GGVJGmGSfm1evrI8PtMqltSzoMOVPOo5MJuN/GC/6/T5UVVU6nY7saYEVyrKMVquF8Xh8oplnIgjCz/DMTdMk6m\u002BGlmX5Z3bSNhchYHga/Df8e/59Q5pkn2g0CoqioCgKGIYh1T8zHA4Ri7mXnhB4barV6jX3hjzxmryffBG8VycSibyu1WqvSOk0AX4A4Q67Z\u002BxJ14gAAAAASUVORK5CYII=",
+              "WhenOpened": "2024-08-09T11:03:10.025Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "ProductList.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\ProductList.xaml.cs",
+              "RelativeDocumentMoniker": "IceCreamShop\\ProductList.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\ProductList.xaml.cs",
+              "RelativeToolTip": "IceCreamShop\\ProductList.xaml.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAAAEEAAAA0AAAA",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAH\u002BSURBVDhP7ZRPaNNQHMe/TdNma2NrW1jUFYZYN0YKHqZischAMCCjh94siEfp0buIeBZ2LYKXHvSWQ4toDkKC0F7EU93NQyEthkFnG9uuaf6YhIcusknBHTz4gR\u002B/x\u002B/7e1/ee8l7IRzhmbi3s0TTzc3zcYQpp3R3K9sk0sJQJPtscgmcSzJ4\u002BeErPvemj99\u002B6t0j0sKEcF96SsbgV\u002BOX\u002BQvxyvu9A9zaSOL2\u002BrK8Zn9R6vU66QBomkYul0OpVNJns9mLYrGoE8mHhhPaImNoI4Nboikcmjb29TkYOr6dZtPbPM\u002BTDmAwGGAymaDb7Q44jttvt9tSoVDQiOyu8AhvPqo7\u002BqHVfP5OReXGCgQ\u002BiRU2BMMwSAcgSZIfiUQC5XIZLMs\u002BSKVSYj6f/\u002B7pgTPs9CbofTPw6E4WQj6JTAyYz\u002BdE/YXjONB1HaIoQtO03el0\u002BpBIQcPrq6Ybbr64jLOMA8e2/MnHYds2RqMR3C2nG43GGVJGmGSfm1evrI8PtMqltSzoMOVPOo5MJuN/GC/6/T5UVVU6nY7saYEVyrKMVquF8Xh8oplnIgjCz/DMTdMk6m\u002BGlmX5Z3bSNhchYHga/Df8e/59Q5pkn2g0CoqioCgKGIYh1T8zHA4Ri7mXnhB4barV6jX3hjzxmryffBG8VycSibyu1WqvSOk0AX4A4Q67Z\u002BxJ14gAAAAASUVORK5CYII=",
+              "WhenOpened": "2024-08-09T11:03:10.025Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "CustomersList.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\CustomersList.xaml",
+              "RelativeDocumentMoniker": "IceCreamShop\\CustomersList.xaml",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\CustomersList.xaml",
+              "RelativeToolTip": "IceCreamShop\\CustomersList.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-08-09T11:03:10.035Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "TIList.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\TIList.xaml",
+              "RelativeDocumentMoniker": "IceCreamShop\\TIList.xaml",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\TIList.xaml",
+              "RelativeToolTip": "IceCreamShop\\TIList.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-08-09T11:03:10.035Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "UCMealBagToSee.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\UCMealBagToSee.xaml",
+              "RelativeDocumentMoniker": "IceCreamShop\\UCMealBagToSee.xaml",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\UCMealBagToSee.xaml",
+              "RelativeToolTip": "IceCreamShop\\UCMealBagToSee.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-08-09T11:03:10.035Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Password.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\Password.xaml.cs",
+              "RelativeDocumentMoniker": "IceCreamShop\\Password.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\Password.xaml.cs",
+              "RelativeToolTip": "IceCreamShop\\Password.xaml.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAhwB0AAAAMAAAA",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAH\u002BSURBVDhP7ZRPaNNQHMe/TdNma2NrW1jUFYZYN0YKHqZischAMCCjh94siEfp0buIeBZ2LYKXHvSWQ4toDkKC0F7EU93NQyEthkFnG9uuaf6YhIcusknBHTz4gR\u002B/x\u002B/7e1/ee8l7IRzhmbi3s0TTzc3zcYQpp3R3K9sk0sJQJPtscgmcSzJ4\u002BeErPvemj99\u002B6t0j0sKEcF96SsbgV\u002BOX\u002BQvxyvu9A9zaSOL2\u002BrK8Zn9R6vU66QBomkYul0OpVNJns9mLYrGoE8mHhhPaImNoI4Nboikcmjb29TkYOr6dZtPbPM\u002BTDmAwGGAymaDb7Q44jttvt9tSoVDQiOyu8AhvPqo7\u002BqHVfP5OReXGCgQ\u002BiRU2BMMwSAcgSZIfiUQC5XIZLMs\u002BSKVSYj6f/\u002B7pgTPs9CbofTPw6E4WQj6JTAyYz\u002BdE/YXjONB1HaIoQtO03el0\u002BpBIQcPrq6Ybbr64jLOMA8e2/MnHYds2RqMR3C2nG43GGVJGmGSfm1evrI8PtMqltSzoMOVPOo5MJuN/GC/6/T5UVVU6nY7saYEVyrKMVquF8Xh8oplnIgjCz/DMTdMk6m\u002BGlmX5Z3bSNhchYHga/Df8e/59Q5pkn2g0CoqioCgKGIYh1T8zHA4Ri7mXnhB4barV6jX3hjzxmryffBG8VycSibyu1WqvSOk0AX4A4Q67Z\u002BxJ14gAAAAASUVORK5CYII=",
+              "WhenOpened": "2024-08-09T11:03:10.035Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "PageOK.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\PageOK.xaml",
+              "RelativeDocumentMoniker": "IceCreamShop\\PageOK.xaml",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\PageOK.xaml",
+              "RelativeToolTip": "IceCreamShop\\PageOK.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-08-09T11:03:10.035Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "MyImage.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\MyImage.cs",
+              "RelativeDocumentMoniker": "IceCreamShop\\MyImage.cs",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\MyImage.cs",
+              "RelativeToolTip": "IceCreamShop\\MyImage.cs",
+              "ViewState": "AQIAACEAAAAAAAAAAAAowEMAAAAnAAAA",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAALNSURBVDhP7VNdSFNhGH7POds8znNy080/BIXldAbJcEkXiaChXRRCCIGK6E1CV/lDeZHl8EowxYtAIgxC7CIvRIe48kLDC5Vz41EmbhpDS51uudOmubNztr7vuILqoiDoyufie3nP9/B8z/tz4Bz/DCoRYc23xlTdqUpXl6rZ6NUoa6g0sJabFrasrkzjmnJ9xZxgMKhnKhi9\u002B6JbI8wJkc7OTuN28fYF\u002BbIMh/OHIuaQ\u002BMAQT8RWJM9JGolTkSpOikkcQRKcilINJigggzyI72gVPRgOhw2RWGRGDWouQkVaExQg8MF7\u002BW7nprNxZXfFTFM0FGcWA5PEABKFiBRxtJS2NGGxoYWhG/Nb85neI68PifLWXGu559BDH50cuUmCHN18vNmrOFz8uHjFG/Ca4/E41JhrwiU5JU\u002BtOVZ7gaHAnsVkvU5NTY3G4rHVbDZbMDJGIAhC0Gq0fJGxKMomsdjWLpLZwloK6l7UTda/rI/bHXZfKBR6hXqVlrj6CYEvgcm\u002Bt31xU69p6iB8kB0QAp\u002BaR5tx3pOgnPVww78BGpUGdFrdMsuyTTqd7rNymwByTqKHMvxhP30sHqMPQA8vDGf4Qj5KlEVkkGByn\u002BQqJhRBSZZwANRwJf6K7wMYeD9QPs6PQzQWvTayOOJsGGswcDscyDH5Lh4U5iqC\u002Bfp8OJVOgd/ncfobUlJSBOTqYe2lWr7CVIEfXjUbzQ\u002B6KruEQmMhoIE4UF\u002BfYa5iqbqoGlz7LnAfuM1tb9p6cM5oGEAlwl5oz02S5BiivQsEAwa0CYUkkG7nPeekP\u002Bg3Tq9Ps6jmOc8jzzLWUtZm6cNS94xrphEttzlNmwaWDAskq5NxaSBKoqP9evstzPsbKIIYs\u002BuzHWh1OiZWJ2BH2AGKpMCUboI8fd5s/\u002B3\u002BpgTtj/jxp9BAP0fBRkqkDfXEhiZro\u002BKUTY7K988Y5/g/APgG2Ocp0eSbumcAAAAASUVORK5CYII=",
+              "WhenOpened": "2024-08-09T11:03:10.035Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "UCProductSal.xaml.cs",
+              "DocumentMoniker": "H:\\\u05DB\u05EA\u05D4 \u05D9\u05D1 \u05EA\u05DB\u05E0\u05D5\u05EA \u05EA\u05E9\u05E4\u05D2\\\u05D9\u05D1 2\\\u05DE\u05D9\u05DB\u05DC \u05E7\u05E8\u05E0\u05D9\\16.05\\IceCreamShop\\IceCreamShop\\UCProductSal.xaml.cs",
+              "ToolTip": "H:\\\u05DB\u05EA\u05D4 \u05D9\u05D1 \u05EA\u05DB\u05E0\u05D5\u05EA \u05EA\u05E9\u05E4\u05D2\\\u05D9\u05D1 2\\\u05DE\u05D9\u05DB\u05DC \u05E7\u05E8\u05E0\u05D9\\16.05\\IceCreamShop\\IceCreamShop\\UCProductSal.xaml.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAAwCgAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-06-06T06:36:10.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "MealList.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\MealList.xaml.cs",
+              "RelativeDocumentMoniker": "IceCreamShop\\MealList.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\MealList.xaml.cs",
+              "RelativeToolTip": "IceCreamShop\\MealList.xaml.cs",
+              "ViewState": "AQIAAEIAAAAAAAAAAAAAAFoAAAAnAAAA",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAH\u002BSURBVDhP7ZRPaNNQHMe/TdNma2NrW1jUFYZYN0YKHqZischAMCCjh94siEfp0buIeBZ2LYKXHvSWQ4toDkKC0F7EU93NQyEthkFnG9uuaf6YhIcusknBHTz4gR\u002B/x\u002B/7e1/ee8l7IRzhmbi3s0TTzc3zcYQpp3R3K9sk0sJQJPtscgmcSzJ4\u002BeErPvemj99\u002B6t0j0sKEcF96SsbgV\u002BOX\u002BQvxyvu9A9zaSOL2\u002BrK8Zn9R6vU66QBomkYul0OpVNJns9mLYrGoE8mHhhPaImNoI4Nboikcmjb29TkYOr6dZtPbPM\u002BTDmAwGGAymaDb7Q44jttvt9tSoVDQiOyu8AhvPqo7\u002BqHVfP5OReXGCgQ\u002BiRU2BMMwSAcgSZIfiUQC5XIZLMs\u002BSKVSYj6f/\u002B7pgTPs9CbofTPw6E4WQj6JTAyYz\u002BdE/YXjONB1HaIoQtO03el0\u002BpBIQcPrq6Ybbr64jLOMA8e2/MnHYds2RqMR3C2nG43GGVJGmGSfm1evrI8PtMqltSzoMOVPOo5MJuN/GC/6/T5UVVU6nY7saYEVyrKMVquF8Xh8oplnIgjCz/DMTdMk6m\u002BGlmX5Z3bSNhchYHga/Df8e/59Q5pkn2g0CoqioCgKGIYh1T8zHA4Ri7mXnhB4barV6jX3hjzxmryffBG8VycSibyu1WqvSOk0AX4A4Q67Z\u002BxJ14gAAAAASUVORK5CYII=",
+              "WhenOpened": "2024-08-09T11:03:10.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "PageMeal.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\PageMeal.xaml.cs",
+              "RelativeDocumentMoniker": "IceCreamShop\\PageMeal.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\PageMeal.xaml.cs",
+              "RelativeToolTip": "IceCreamShop\\PageMeal.xaml.cs",
+              "ViewState": "AQIAABkAAAAAAAAAAAAswDQAAAA6AAAA",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAH\u002BSURBVDhP7ZRPaNNQHMe/TdNma2NrW1jUFYZYN0YKHqZischAMCCjh94siEfp0buIeBZ2LYKXHvSWQ4toDkKC0F7EU93NQyEthkFnG9uuaf6YhIcusknBHTz4gR\u002B/x\u002B/7e1/ee8l7IRzhmbi3s0TTzc3zcYQpp3R3K9sk0sJQJPtscgmcSzJ4\u002BeErPvemj99\u002B6t0j0sKEcF96SsbgV\u002BOX\u002BQvxyvu9A9zaSOL2\u002BrK8Zn9R6vU66QBomkYul0OpVNJns9mLYrGoE8mHhhPaImNoI4Nboikcmjb29TkYOr6dZtPbPM\u002BTDmAwGGAymaDb7Q44jttvt9tSoVDQiOyu8AhvPqo7\u002BqHVfP5OReXGCgQ\u002BiRU2BMMwSAcgSZIfiUQC5XIZLMs\u002BSKVSYj6f/\u002B7pgTPs9CbofTPw6E4WQj6JTAyYz\u002BdE/YXjONB1HaIoQtO03el0\u002BpBIQcPrq6Ybbr64jLOMA8e2/MnHYds2RqMR3C2nG43GGVJGmGSfm1evrI8PtMqltSzoMOVPOo5MJuN/GC/6/T5UVVU6nY7saYEVyrKMVquF8Xh8oplnIgjCz/DMTdMk6m\u002BGlmX5Z3bSNhchYHga/Df8e/59Q5pkn2g0CoqioCgKGIYh1T8zHA4Ri7mXnhB4barV6jX3hjzxmryffBG8VycSibyu1WqvSOk0AX4A4Q67Z\u002BxJ14gAAAAASUVORK5CYII=",
+              "WhenOpened": "2024-08-09T11:03:10.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\App.config",
+              "RelativeDocumentMoniker": "IceCreamShop\\App.config",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\App.config",
+              "RelativeToolTip": "IceCreamShop\\App.config",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAABTAAAA",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAKcSURBVDhPrVRPSJphGP/5aaUrAw2L7Wa2LgkWsXXcQCIopoghJAMv0aHbFh08jAW7Kju7o3gsdlilHRRJJLSBgoThIVC72D/7Y2pY2vO9fH5szFqO/eDh9Xue9/v5fr/n97z435AIKxYXF\u002Beq1erc1dWVkGmNjo4ODA0NwWw2F7u6uj7o9fozocQgEjocjpW\u002Bvr7PtEHItMbBwQGKxSJoX2lkZMTT29v7bXR0NCOUIRNWlMtlaLVaTE1NCZnW2NraYhGPx3sISxqNphyLxXwTExOMlGO72kSj0cD19TX8fj\u002BOj48/3d3dLZyfn6v52j8RNnF7e4twOIzDw8MF0vYrn2ubcGxsDPPz82KQ7qATKqn0\u002Bwmnp6dBOkAul6OzsxNSqRQSidgzEf39/aBmiNHd3c0kaIIRkg6vdDrdS54gkUggm83i5uYGHMe1JH0M3NHR0fN6vb60t7dncrlccDqd8Hq9jJTyjLQdcPTSTzrFd4PB4JmdnUWtVkMwGMTa2hrS6TRkMtFZTwLndrtfRCKRj6RFqVKpfOF1IZHZp\u002BdyOaZlO\u002BCi0ShCodDr1dXVN6lUSndycsIILy4umNnb1pBGh3c9dnZ23hYKBXsmk2H\u002B4rXjNeTJ2yHljEYj81I\u002Bn8f\u002B/j4janb38vISp6enD1qoFTi73Q6LxQJqClQqFQuaT9DNg83NTfh8Ptaop5JyCoXCxAeZ2UTPpsHBQcfy8vLZ\u002BPg4qEnY3t6Gx\u002BNhNwxP\u002BDcbydRq9Q/hN8PGxkYPmVpDw79AfzLMd5uaxiZiZmYGpVKJ2akJvnm/WusPkw0MDJRocdPAP6P1PX3ucDKZZN4kS\u002B2SroVAICCOm1KpZJcuPe\u002ByxGOgRq2sr683JicnG1artWGz2d4JpQcA3AOOGSI59OotsgAAAABJRU5ErkJggg==",
+              "WhenOpened": "2024-08-09T11:03:10.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ShowThisOrder.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\ShowThisOrder.xaml",
+              "RelativeDocumentMoniker": "IceCreamShop\\ShowThisOrder.xaml",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\ShowThisOrder.xaml",
+              "RelativeToolTip": "IceCreamShop\\ShowThisOrder.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-08-09T11:03:10.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Password.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\Password.xaml",
+              "RelativeDocumentMoniker": "IceCreamShop\\Password.xaml",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\Password.xaml",
+              "RelativeToolTip": "IceCreamShop\\Password.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-08-09T11:03:10.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "UCMealBagToSee.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\UCMealBagToSee.xaml.cs",
+              "RelativeDocumentMoniker": "IceCreamShop\\UCMealBagToSee.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\UCMealBagToSee.xaml.cs",
+              "RelativeToolTip": "IceCreamShop\\UCMealBagToSee.xaml.cs",
+              "ViewState": "AQIAADkAAAAAAAAAAAASwE0AAAAAAAAA",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAH\u002BSURBVDhP7ZRPaNNQHMe/TdNma2NrW1jUFYZYN0YKHqZischAMCCjh94siEfp0buIeBZ2LYKXHvSWQ4toDkKC0F7EU93NQyEthkFnG9uuaf6YhIcusknBHTz4gR\u002B/x\u002B/7e1/ee8l7IRzhmbi3s0TTzc3zcYQpp3R3K9sk0sJQJPtscgmcSzJ4\u002BeErPvemj99\u002B6t0j0sKEcF96SsbgV\u002BOX\u002BQvxyvu9A9zaSOL2\u002BrK8Zn9R6vU66QBomkYul0OpVNJns9mLYrGoE8mHhhPaImNoI4Nboikcmjb29TkYOr6dZtPbPM\u002BTDmAwGGAymaDb7Q44jttvt9tSoVDQiOyu8AhvPqo7\u002BqHVfP5OReXGCgQ\u002BiRU2BMMwSAcgSZIfiUQC5XIZLMs\u002BSKVSYj6f/\u002B7pgTPs9CbofTPw6E4WQj6JTAyYz\u002BdE/YXjONB1HaIoQtO03el0\u002BpBIQcPrq6Ybbr64jLOMA8e2/MnHYds2RqMR3C2nG43GGVJGmGSfm1evrI8PtMqltSzoMOVPOo5MJuN/GC/6/T5UVVU6nY7saYEVyrKMVquF8Xh8oplnIgjCz/DMTdMk6m\u002BGlmX5Z3bSNhchYHga/Df8e/59Q5pkn2g0CoqioCgKGIYh1T8zHA4Ri7mXnhB4barV6jX3hjzxmryffBG8VycSibyu1WqvSOk0AX4A4Q67Z\u002BxJ14gAAAAASUVORK5CYII=",
+              "WhenOpened": "2024-08-09T11:03:10.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AddCustomer.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\AddCustomer.xaml",
+              "RelativeDocumentMoniker": "IceCreamShop\\AddCustomer.xaml",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\AddCustomer.xaml",
+              "RelativeToolTip": "IceCreamShop\\AddCustomer.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-08-09T11:03:10.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "UCShowMeal.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\UCShowMeal.xaml",
+              "RelativeDocumentMoniker": "IceCreamShop\\UCShowMeal.xaml",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\UCShowMeal.xaml",
+              "RelativeToolTip": "IceCreamShop\\UCShowMeal.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-08-09T11:03:10.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "PageMeal.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\PageMeal.xaml",
+              "RelativeDocumentMoniker": "IceCreamShop\\PageMeal.xaml",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\PageMeal.xaml",
+              "RelativeToolTip": "IceCreamShop\\PageMeal.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-08-09T11:03:10.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "UpdatePassword.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\UpdatePassword.xaml.cs",
+              "RelativeDocumentMoniker": "IceCreamShop\\UpdatePassword.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\UpdatePassword.xaml.cs",
+              "RelativeToolTip": "IceCreamShop\\UpdatePassword.xaml.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAADwvxoAAAAMAAAA",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAH\u002BSURBVDhP7ZRPaNNQHMe/TdNma2NrW1jUFYZYN0YKHqZischAMCCjh94siEfp0buIeBZ2LYKXHvSWQ4toDkKC0F7EU93NQyEthkFnG9uuaf6YhIcusknBHTz4gR\u002B/x\u002B/7e1/ee8l7IRzhmbi3s0TTzc3zcYQpp3R3K9sk0sJQJPtscgmcSzJ4\u002BeErPvemj99\u002B6t0j0sKEcF96SsbgV\u002BOX\u002BQvxyvu9A9zaSOL2\u002BrK8Zn9R6vU66QBomkYul0OpVNJns9mLYrGoE8mHhhPaImNoI4Nboikcmjb29TkYOr6dZtPbPM\u002BTDmAwGGAymaDb7Q44jttvt9tSoVDQiOyu8AhvPqo7\u002BqHVfP5OReXGCgQ\u002BiRU2BMMwSAcgSZIfiUQC5XIZLMs\u002BSKVSYj6f/\u002B7pgTPs9CbofTPw6E4WQj6JTAyYz\u002BdE/YXjONB1HaIoQtO03el0\u002BpBIQcPrq6Ybbr64jLOMA8e2/MnHYds2RqMR3C2nG43GGVJGmGSfm1evrI8PtMqltSzoMOVPOo5MJuN/GC/6/T5UVVU6nY7saYEVyrKMVquF8Xh8oplnIgjCz/DMTdMk6m\u002BGlmX5Z3bSNhchYHga/Df8e/59Q5pkn2g0CoqioCgKGIYh1T8zHA4Ri7mXnhB4barV6jX3hjzxmryffBG8VycSibyu1WqvSOk0AX4A4Q67Z\u002BxJ14gAAAAASUVORK5CYII=",
+              "WhenOpened": "2024-08-09T11:03:10.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "AddProduct.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\AddProduct.xaml",
+              "RelativeDocumentMoniker": "IceCreamShop\\AddProduct.xaml",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\AddProduct.xaml",
+              "RelativeToolTip": "IceCreamShop\\AddProduct.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-08-09T11:03:10.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "AddOrder.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\AddOrder.xaml",
+              "RelativeDocumentMoniker": "IceCreamShop\\AddOrder.xaml",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\AddOrder.xaml",
+              "RelativeToolTip": "IceCreamShop\\AddOrder.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-08-09T11:03:10.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "UCProduct.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\UCProduct.xaml",
+              "RelativeDocumentMoniker": "IceCreamShop\\UCProduct.xaml",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\UCProduct.xaml",
+              "RelativeToolTip": "IceCreamShop\\UCProduct.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-08-09T11:03:10.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Amount.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\Amount.xaml",
+              "RelativeDocumentMoniker": "IceCreamShop\\Amount.xaml",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\Amount.xaml",
+              "RelativeToolTip": "IceCreamShop\\Amount.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-08-09T11:03:10.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Pay.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\Pay.xaml.cs",
+              "RelativeDocumentMoniker": "IceCreamShop\\Pay.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\Pay.xaml.cs",
+              "RelativeToolTip": "IceCreamShop\\Pay.xaml.cs",
+              "ViewState": "AQIAABAAAAAAAAAAAAArwCYAAAArAAAA",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAH\u002BSURBVDhP7ZRPaNNQHMe/TdNma2NrW1jUFYZYN0YKHqZischAMCCjh94siEfp0buIeBZ2LYKXHvSWQ4toDkKC0F7EU93NQyEthkFnG9uuaf6YhIcusknBHTz4gR\u002B/x\u002B/7e1/ee8l7IRzhmbi3s0TTzc3zcYQpp3R3K9sk0sJQJPtscgmcSzJ4\u002BeErPvemj99\u002B6t0j0sKEcF96SsbgV\u002BOX\u002BQvxyvu9A9zaSOL2\u002BrK8Zn9R6vU66QBomkYul0OpVNJns9mLYrGoE8mHhhPaImNoI4Nboikcmjb29TkYOr6dZtPbPM\u002BTDmAwGGAymaDb7Q44jttvt9tSoVDQiOyu8AhvPqo7\u002BqHVfP5OReXGCgQ\u002BiRU2BMMwSAcgSZIfiUQC5XIZLMs\u002BSKVSYj6f/\u002B7pgTPs9CbofTPw6E4WQj6JTAyYz\u002BdE/YXjONB1HaIoQtO03el0\u002BpBIQcPrq6Ybbr64jLOMA8e2/MnHYds2RqMR3C2nG43GGVJGmGSfm1evrI8PtMqltSzoMOVPOo5MJuN/GC/6/T5UVVU6nY7saYEVyrKMVquF8Xh8oplnIgjCz/DMTdMk6m\u002BGlmX5Z3bSNhchYHga/Df8e/59Q5pkn2g0CoqioCgKGIYh1T8zHA4Ri7mXnhB4barV6jX3hjzxmryffBG8VycSibyu1WqvSOk0AX4A4Q67Z\u002BxJ14gAAAAASUVORK5CYII=",
+              "WhenOpened": "2024-08-09T11:03:10.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "UCMealBag.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\UCMealBag.xaml.cs",
+              "RelativeDocumentMoniker": "IceCreamShop\\UCMealBag.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\UCMealBag.xaml.cs",
+              "RelativeToolTip": "IceCreamShop\\UCMealBag.xaml.cs",
+              "ViewState": "AQIAADoAAAAAAAAAAAArwD8AAAANAAAA",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAH\u002BSURBVDhP7ZRPaNNQHMe/TdNma2NrW1jUFYZYN0YKHqZischAMCCjh94siEfp0buIeBZ2LYKXHvSWQ4toDkKC0F7EU93NQyEthkFnG9uuaf6YhIcusknBHTz4gR\u002B/x\u002B/7e1/ee8l7IRzhmbi3s0TTzc3zcYQpp3R3K9sk0sJQJPtscgmcSzJ4\u002BeErPvemj99\u002B6t0j0sKEcF96SsbgV\u002BOX\u002BQvxyvu9A9zaSOL2\u002BrK8Zn9R6vU66QBomkYul0OpVNJns9mLYrGoE8mHhhPaImNoI4Nboikcmjb29TkYOr6dZtPbPM\u002BTDmAwGGAymaDb7Q44jttvt9tSoVDQiOyu8AhvPqo7\u002BqHVfP5OReXGCgQ\u002BiRU2BMMwSAcgSZIfiUQC5XIZLMs\u002BSKVSYj6f/\u002B7pgTPs9CbofTPw6E4WQj6JTAyYz\u002BdE/YXjONB1HaIoQtO03el0\u002BpBIQcPrq6Ybbr64jLOMA8e2/MnHYds2RqMR3C2nG43GGVJGmGSfm1evrI8PtMqltSzoMOVPOo5MJuN/GC/6/T5UVVU6nY7saYEVyrKMVquF8Xh8oplnIgjCz/DMTdMk6m\u002BGlmX5Z3bSNhchYHga/Df8e/59Q5pkn2g0CoqioCgKGIYh1T8zHA4Ri7mXnhB4barV6jX3hjzxmryffBG8VycSibyu1WqvSOk0AX4A4Q67Z\u002BxJ14gAAAAASUVORK5CYII=",
+              "WhenOpened": "2024-08-09T11:03:10.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "UCIngredient.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\UCIngredient.xaml",
+              "RelativeDocumentMoniker": "IceCreamShop\\UCIngredient.xaml",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\UCIngredient.xaml",
+              "RelativeToolTip": "IceCreamShop\\UCIngredient.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-08-09T11:03:10.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "TypeIngredientList.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\TypeIngredientList.xaml",
+              "RelativeDocumentMoniker": "IceCreamShop\\TypeIngredientList.xaml",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\TypeIngredientList.xaml",
+              "RelativeToolTip": "IceCreamShop\\TypeIngredientList.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-08-09T11:03:10.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "UserControl2.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\UserControl2.xaml.cs",
+              "RelativeDocumentMoniker": "IceCreamShop\\UserControl2.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\UserControl2.xaml.cs",
+              "RelativeToolTip": "IceCreamShop\\UserControl2.xaml.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAASwDcAAABEAAAA",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAH\u002BSURBVDhP7ZRPaNNQHMe/TdNma2NrW1jUFYZYN0YKHqZischAMCCjh94siEfp0buIeBZ2LYKXHvSWQ4toDkKC0F7EU93NQyEthkFnG9uuaf6YhIcusknBHTz4gR\u002B/x\u002B/7e1/ee8l7IRzhmbi3s0TTzc3zcYQpp3R3K9sk0sJQJPtscgmcSzJ4\u002BeErPvemj99\u002B6t0j0sKEcF96SsbgV\u002BOX\u002BQvxyvu9A9zaSOL2\u002BrK8Zn9R6vU66QBomkYul0OpVNJns9mLYrGoE8mHhhPaImNoI4Nboikcmjb29TkYOr6dZtPbPM\u002BTDmAwGGAymaDb7Q44jttvt9tSoVDQiOyu8AhvPqo7\u002BqHVfP5OReXGCgQ\u002BiRU2BMMwSAcgSZIfiUQC5XIZLMs\u002BSKVSYj6f/\u002B7pgTPs9CbofTPw6E4WQj6JTAyYz\u002BdE/YXjONB1HaIoQtO03el0\u002BpBIQcPrq6Ybbr64jLOMA8e2/MnHYds2RqMR3C2nG43GGVJGmGSfm1evrI8PtMqltSzoMOVPOo5MJuN/GC/6/T5UVVU6nY7saYEVyrKMVquF8Xh8oplnIgjCz/DMTdMk6m\u002BGlmX5Z3bSNhchYHga/Df8e/59Q5pkn2g0CoqioCgKGIYh1T8zHA4Ri7mXnhB4barV6jX3hjzxmryffBG8VycSibyu1WqvSOk0AX4A4Q67Z\u002BxJ14gAAAAASUVORK5CYII=",
+              "WhenOpened": "2024-08-09T11:03:10.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "UserControl2.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\UserControl2.xaml",
+              "RelativeDocumentMoniker": "IceCreamShop\\UserControl2.xaml",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\UserControl2.xaml",
+              "RelativeToolTip": "IceCreamShop\\UserControl2.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-08-09T11:03:10.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "UCProductSal.xaml",
+              "DocumentMoniker": "H:\\\u05DB\u05EA\u05D4 \u05D9\u05D1 \u05EA\u05DB\u05E0\u05D5\u05EA \u05EA\u05E9\u05E4\u05D2\\\u05D9\u05D1 2\\\u05DE\u05D9\u05DB\u05DC \u05E7\u05E8\u05E0\u05D9\\16.05\\IceCreamShop\\IceCreamShop\\UCProductSal.xaml",
+              "ToolTip": "H:\\\u05DB\u05EA\u05D4 \u05D9\u05D1 \u05EA\u05DB\u05E0\u05D5\u05EA \u05EA\u05E9\u05E4\u05D2\\\u05D9\u05D1 2\\\u05DE\u05D9\u05DB\u05DC \u05E7\u05E8\u05E0\u05D9\\16.05\\IceCreamShop\\IceCreamShop\\UCProductSal.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2023-06-06T06:36:10.479Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "TIList.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\TIList.xaml.cs",
+              "RelativeDocumentMoniker": "IceCreamShop\\TIList.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\TIList.xaml.cs",
+              "RelativeToolTip": "IceCreamShop\\TIList.xaml.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAADwvyIAAABNAAAA",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAH\u002BSURBVDhP7ZRPaNNQHMe/TdNma2NrW1jUFYZYN0YKHqZischAMCCjh94siEfp0buIeBZ2LYKXHvSWQ4toDkKC0F7EU93NQyEthkFnG9uuaf6YhIcusknBHTz4gR\u002B/x\u002B/7e1/ee8l7IRzhmbi3s0TTzc3zcYQpp3R3K9sk0sJQJPtscgmcSzJ4\u002BeErPvemj99\u002B6t0j0sKEcF96SsbgV\u002BOX\u002BQvxyvu9A9zaSOL2\u002BrK8Zn9R6vU66QBomkYul0OpVNJns9mLYrGoE8mHhhPaImNoI4Nboikcmjb29TkYOr6dZtPbPM\u002BTDmAwGGAymaDb7Q44jttvt9tSoVDQiOyu8AhvPqo7\u002BqHVfP5OReXGCgQ\u002BiRU2BMMwSAcgSZIfiUQC5XIZLMs\u002BSKVSYj6f/\u002B7pgTPs9CbofTPw6E4WQj6JTAyYz\u002BdE/YXjONB1HaIoQtO03el0\u002BpBIQcPrq6Ybbr64jLOMA8e2/MnHYds2RqMR3C2nG43GGVJGmGSfm1evrI8PtMqltSzoMOVPOo5MJuN/GC/6/T5UVVU6nY7saYEVyrKMVquF8Xh8oplnIgjCz/DMTdMk6m\u002BGlmX5Z3bSNhchYHga/Df8e/59Q5pkn2g0CoqioCgKGIYh1T8zHA4Ri7mXnhB4barV6jX3hjzxmryffBG8VycSibyu1WqvSOk0AX4A4Q67Z\u002BxJ14gAAAAASUVORK5CYII=",
+              "WhenOpened": "2024-08-09T11:03:10.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "UCMeal.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\UCMeal.xaml",
+              "RelativeDocumentMoniker": "IceCreamShop\\UCMeal.xaml",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\UCMeal.xaml",
+              "RelativeToolTip": "IceCreamShop\\UCMeal.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-08-09T11:03:10.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "manager.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\manager.xaml",
+              "RelativeDocumentMoniker": "IceCreamShop\\manager.xaml",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\manager.xaml",
+              "RelativeToolTip": "IceCreamShop\\manager.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-08-09T11:03:10.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "AddIngredient.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\AddIngredient.xaml.cs",
+              "RelativeDocumentMoniker": "IceCreamShop\\AddIngredient.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\AddIngredient.xaml.cs",
+              "RelativeToolTip": "IceCreamShop\\AddIngredient.xaml.cs",
+              "ViewState": "AQIAACwAAAAAAAAAAADwv0AAAAA3AAAA",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAH\u002BSURBVDhP7ZRPaNNQHMe/TdNma2NrW1jUFYZYN0YKHqZischAMCCjh94siEfp0buIeBZ2LYKXHvSWQ4toDkKC0F7EU93NQyEthkFnG9uuaf6YhIcusknBHTz4gR\u002B/x\u002B/7e1/ee8l7IRzhmbi3s0TTzc3zcYQpp3R3K9sk0sJQJPtscgmcSzJ4\u002BeErPvemj99\u002B6t0j0sKEcF96SsbgV\u002BOX\u002BQvxyvu9A9zaSOL2\u002BrK8Zn9R6vU66QBomkYul0OpVNJns9mLYrGoE8mHhhPaImNoI4Nboikcmjb29TkYOr6dZtPbPM\u002BTDmAwGGAymaDb7Q44jttvt9tSoVDQiOyu8AhvPqo7\u002BqHVfP5OReXGCgQ\u002BiRU2BMMwSAcgSZIfiUQC5XIZLMs\u002BSKVSYj6f/\u002B7pgTPs9CbofTPw6E4WQj6JTAyYz\u002BdE/YXjONB1HaIoQtO03el0\u002BpBIQcPrq6Ybbr64jLOMA8e2/MnHYds2RqMR3C2nG43GGVJGmGSfm1evrI8PtMqltSzoMOVPOo5MJuN/GC/6/T5UVVU6nY7saYEVyrKMVquF8Xh8oplnIgjCz/DMTdMk6m\u002BGlmX5Z3bSNhchYHga/Df8e/59Q5pkn2g0CoqioCgKGIYh1T8zHA4Ri7mXnhB4barV6jX3hjzxmryffBG8VycSibyu1WqvSOk0AX4A4Q67Z\u002BxJ14gAAAAASUVORK5CYII=",
+              "WhenOpened": "2024-08-09T11:03:10.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "MealList.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\MealList.xaml",
+              "RelativeDocumentMoniker": "IceCreamShop\\MealList.xaml",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\MealList.xaml",
+              "RelativeToolTip": "IceCreamShop\\MealList.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-08-09T11:03:10.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "UpdatePassword.g.i.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\obj\\Debug\\UpdatePassword.g.i.cs",
+              "RelativeDocumentMoniker": "IceCreamShop\\obj\\Debug\\UpdatePassword.g.i.cs",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\obj\\Debug\\UpdatePassword.g.i.cs",
+              "RelativeToolTip": "IceCreamShop\\obj\\Debug\\UpdatePassword.g.i.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAAAIwCgAAAAEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-09T11:03:10.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "UpdatePassword.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\UpdatePassword.xaml",
+              "RelativeDocumentMoniker": "IceCreamShop\\UpdatePassword.xaml",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\UpdatePassword.xaml",
+              "RelativeToolTip": "IceCreamShop\\UpdatePassword.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-08-09T11:03:10.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "DetailOrder.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\DetailOrder.xaml.cs",
+              "RelativeDocumentMoniker": "IceCreamShop\\DetailOrder.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\DetailOrder.xaml.cs",
+              "RelativeToolTip": "IceCreamShop\\DetailOrder.xaml.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAADwvx0AAAAiAAAA",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAH\u002BSURBVDhP7ZRPaNNQHMe/TdNma2NrW1jUFYZYN0YKHqZischAMCCjh94siEfp0buIeBZ2LYKXHvSWQ4toDkKC0F7EU93NQyEthkFnG9uuaf6YhIcusknBHTz4gR\u002B/x\u002B/7e1/ee8l7IRzhmbi3s0TTzc3zcYQpp3R3K9sk0sJQJPtscgmcSzJ4\u002BeErPvemj99\u002B6t0j0sKEcF96SsbgV\u002BOX\u002BQvxyvu9A9zaSOL2\u002BrK8Zn9R6vU66QBomkYul0OpVNJns9mLYrGoE8mHhhPaImNoI4Nboikcmjb29TkYOr6dZtPbPM\u002BTDmAwGGAymaDb7Q44jttvt9tSoVDQiOyu8AhvPqo7\u002BqHVfP5OReXGCgQ\u002BiRU2BMMwSAcgSZIfiUQC5XIZLMs\u002BSKVSYj6f/\u002B7pgTPs9CbofTPw6E4WQj6JTAyYz\u002BdE/YXjONB1HaIoQtO03el0\u002BpBIQcPrq6Ybbr64jLOMA8e2/MnHYds2RqMR3C2nG43GGVJGmGSfm1evrI8PtMqltSzoMOVPOo5MJuN/GC/6/T5UVVU6nY7saYEVyrKMVquF8Xh8oplnIgjCz/DMTdMk6m\u002BGlmX5Z3bSNhchYHga/Df8e/59Q5pkn2g0CoqioCgKGIYh1T8zHA4Ri7mXnhB4barV6jX3hjzxmryffBG8VycSibyu1WqvSOk0AX4A4Q67Z\u002BxJ14gAAAAASUVORK5CYII=",
+              "WhenOpened": "2024-08-09T11:03:10.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "DetailOrder.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\DetailOrder.xaml",
+              "RelativeDocumentMoniker": "IceCreamShop\\DetailOrder.xaml",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\DetailOrder.xaml",
+              "RelativeToolTip": "IceCreamShop\\DetailOrder.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-08-09T11:03:10.176Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\App.xaml",
+              "RelativeDocumentMoniker": "IceCreamShop\\App.xaml",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\App.xaml",
+              "RelativeToolTip": "IceCreamShop\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-08-09T11:03:10.176Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "ClientList.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\ClientList.xaml",
+              "RelativeDocumentMoniker": "IceCreamShop\\ClientList.xaml",
+              "ToolTip": "C:\\Users\\user\\Pictures\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D1\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\\\u05D7\u05D3\u05E9\\IceCreamShop\\ClientList.xaml",
+              "RelativeToolTip": "IceCreamShop\\ClientList.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-08-09T11:03:10.176Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
